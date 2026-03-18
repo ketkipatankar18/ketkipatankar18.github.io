@@ -1,62 +1,42 @@
-# Personal Website (GitHub Pages)
+# Personal Portfolio Website
 
-This is a fast, static, recruiter-friendly personal site designed to be hosted on GitHub Pages.
+Welcome, and thank you for taking the time to view my portfolio.
 
-## Edit content (no code changes)
+This website presents a focused overview of my background, industry and research experience. It is designed to help recruiters, hiring managers, and collaborators quickly understand the areas I have worked in, the projects I have built, and the skills I bring to a team.
 
-- Update [`data/content.json`](data/content.json)
-  - **Links**: replace `PLACEHOLDER` URLs with your real URLs
-  - **Headshot**: set `site.headshot.src` to your image path (default: `assets/headshot.jpg`)
-  - **Resume**: put your PDF at `assets/resume.pdf` (or update the path in `site.contact.resumePdfUrl`)
-  - **Project GIFs**: add GIFs at the paths referenced by each project (e.g. `assets/gifs/snapchef.gif`)
+## Live Website
 
-## Add assets
+`https://ketkipatankar18.github.io/`
 
-Suggested structure:
+## What you’ll find here
 
-```
-assets/
-  headshot.jpg
-  resume.pdf
-  gifs/
-    snapchef.gif
-    guidedface.gif
-    motion.gif
-    segmentation.gif
-    lowlight.gif
-    movierating.gif
-```
+- A brief professional introduction and summary
+- A timeline of my work experience
+- Selected projects and technical work
+- My education background
+- Technical skills and tools
+- Certifications
+- Recommendations
+- Resume access and contact links
 
-If a GIF or headshot is missing, the UI will show a tasteful fallback.
+## About this portfolio
 
-## Run locally
+This portfolio is built as a lightweight static website and is structured to be easy to maintain and personalize. It’s a reflection of my work, my experiments, and my journey in tech-ready for anyone curious to explore what I’ve been up to.
 
-If you have Python:
+## Using this template
 
-```bash
-python3 -m http.server 5173
-```
+If you are using this template as a starting point for your own portfolio, here are the main places you will likely want to update:
 
-Then open `http://localhost:5173`.
+- `data/content.json` — main content file for your name, summary, contact information, skills, certifications, education, work experience, projects, and recommendations
+- `assets/headshot.jpg` — profile image shown on the portfolio
+- `assets/resume.pdf` — resume file linked from the website
+- `assets/gifs/` — project preview GIFs used in the Projects section
+- `assets/logos/` — school, company, or organization logos
+- `style.css` — colors, spacing, layout, and visual styling
+- `script.js` — rendering logic, interactions, and section behavior
 
-## Deploy to GitHub Pages
+If you change asset file names or locations, make sure to also update the corresponding paths in `data/content.json`.
 
-### Option A (recommended): `username.github.io`
+## Contact
 
-1. Create a repo named **`<your-username>.github.io`**
-2. Put these files at the repo root (same level as `index.html`)
-3. Push to `main`
-4. Your site will be live at `https://<your-username>.github.io`
-
-### Option B: Pages from a project repo
-
-1. Create any repo name (e.g. `my-portfolio`)
-2. Push this folder to the repo
-3. GitHub → **Settings** → **Pages**
-4. **Build and deployment**: Deploy from a branch
-5. Select `main` and `/ (root)` and save
-
-## Visitor tracking (later)
-
-GitHub Pages is static; real “private stats in-site” needs an external service or a backend.\nWhen you’re ready, we can add a one-line analytics snippet (Google Analytics / Cloudflare Web Analytics / Plausible).
-
+If you would like to connect, discuss an opportunity, or learn more about any of the work featured here, please use the contact information provided on the website.

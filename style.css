@@ -199,18 +199,29 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   padding: 12px 0;
+  flex-wrap: wrap;
 }
 
 .tabs {
-  display: none;
+  display: flex;
   align-items: center;
   gap: 8px;
   padding: 6px;
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   background: rgba(255, 255, 255, 0.03);
+  width: 100%;
+  order: 3;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .tabBtn {
@@ -224,6 +235,7 @@ button {
     color var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
   user-select: none;
   white-space: nowrap;
+  flex: 0 0 auto;
 }
 
 .tabBtn:hover {
@@ -1685,9 +1697,6 @@ button {
 @media (min-width: 860px) {
   .expItemSummary {
     grid-template-columns: minmax(0, 1fr) auto;
-  }
-  .tabs {
-    display: flex;
   }
   .heroGrid {
     grid-template-columns: 1.3fr 0.7fr;

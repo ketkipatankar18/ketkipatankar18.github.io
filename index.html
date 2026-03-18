@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ketki Patankar — ML, Computer Vision, Data + Cloud. Projects, experience, skills, and recommendations."
+    />
+    <title>Ketki Patankar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skipLink" href="#main">Skip to content</a>
+
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+    <header class="topbar" id="top">
+      <div class="container topbarInner">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brandMark" aria-hidden="true"></span>
+          <span class="brandText" id="brandName">Ketki Patankar</span>
+        </a>
+
+        <div class="tabs" role="tablist" aria-label="Sections">
+          <button class="tabBtn isActive" type="button" role="tab" aria-selected="true" aria-controls="panel-summary" id="tab-summary">
+            Summary
+          </button>
+          <button class="tabBtn" type="button" role="tab" aria-selected="false" aria-controls="panel-experience" id="tab-experience">
+            Work Experience
+          </button>
+          <button class="tabBtn" type="button" role="tab" aria-selected="false" aria-controls="panel-projects" id="tab-projects">
+            Projects
+          </button>
+          <button class="tabBtn" type="button" role="tab" aria-selected="false" aria-controls="panel-skills" id="tab-skills">
+            Skills
+          </button>
+          <button class="tabBtn" type="button" role="tab" aria-selected="false" aria-controls="panel-education" id="tab-education">
+            Education
+          </button>
+          <button class="tabBtn" type="button" role="tab" aria-selected="false" aria-controls="panel-recommendations" id="tab-recommendations">
+            Recommendations
+          </button>
+        </div>
+
+        <div class="topbarActions">
+          <button class="iconBtn" id="themeToggle" type="button" aria-label="Toggle theme">
+            <span class="iconBtnDot" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section panel isActive" id="panel-summary" role="tabpanel" aria-labelledby="tab-summary" tabindex="0">
+        <div class="container heroGrid">
+          <div class="heroCopy">
+            <div class="kicker" id="heroKicker">Machine Learning • Computer Vision • Data + Cloud</div>
+            <h1 class="heroTitle">
+              <span class="heroName" id="heroName">Ketki Patankar</span>
+            </h1>
+            <p class="heroMeta" id="heroMeta">San Diego, CA</p>
+
+            <div class="summaryBlock" aria-label="Professional summary">
+              <div class="miniTitle">Professional Summary</div>
+              <div class="summaryText" id="professionalSummary">
+                <p class="skeletonPara"></p>
+                <p class="skeletonPara"></p>
+              </div>
+            </div>
+
+            <div class="contactIcons" id="summaryContacts" aria-label="Contact info"></div>
+          </div>
+
+          <aside class="heroSide" aria-label="Profile">
+            <div class="headshotCard">
+              <img
+                class="headshot"
+                id="headshotImg"
+                src="assets/headshot.jpg"
+                alt="Professional headshot"
+                loading="eager"
+                decoding="async"
+                onerror="this.style.display='none'"
+              />
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0" hidden>
+        <div class="container">
+          <div class="sectionHead">
+            <h2 class="sectionTitle">Work Experience</h2>
+          </div>
+          <div class="timeline timelineGrouped" id="experienceTimeline"></div>
+        </div>
+      </section>
+
+      <section class="section panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" hidden>
+        <div class="container">
+          <div class="sectionHead">
+            <h2 class="sectionTitle">Projects</h2>
+          </div>
+
+          <!-- <div class="filters" id="projectFilters" aria-label="Project filters"></div> -->
+          <div class="filtersWrapper">
+            <div class="filtersLabel">Filter projects by tech stack</div>
+            <div id="projectFilters" class="filters"></div>
+          </div>
+          <div class="cardGrid" id="projectsGrid" aria-label="Project list"></div>
+        </div>
+      </section>
+
+      <section class="section panel" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" tabindex="0" hidden>
+        <div class="container">
+          <div class="sectionHead">
+            <h2 class="sectionTitle">Skills</h2>
+          </div>
+          <div class="skillsGrid" id="skillsGrid"></div>
+
+          <div class="sectionHead sectionHeadTight">
+            <h3 class="sectionTitleSm">Certifications</h3>
+          </div>
+          <div class="chipRow" id="certificationsRow" aria-label="Certifications"></div>
+        </div>
+      </section>
+
+      <section class="section panel" id="panel-education" role="tabpanel" aria-labelledby="tab-education" tabindex="0" hidden>
+        <div class="container">
+          <div class="sectionHead">
+            <h2 class="sectionTitle">Education</h2>
+          </div>
+          <div class="cardGrid" id="educationGrid"></div>
+        </div>
+      </section>
+
+      <section class="section panel" id="panel-recommendations" role="tabpanel" aria-labelledby="tab-recommendations" tabindex="0" hidden>
+        <div class="container">
+          <div class="sectionHead">
+            <h2 class="sectionTitle">Recommendations</h2>
+          </div>
+          <div class="cardGrid" id="recommendationsGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footerInner">
+        <div class="footerLeft">
+          <div class="footerBrand" id="footerName">Ketki Patankar</div>
+          <div class="footerNote">Built for GitHub Pages • Fast, accessible, and data-driven.</div>
+        </div>
+        <!-- <div class="footerRight"> -->
+          <!-- <button class="footerLink" type="button" data-open-contact>Contact</button> -->
+        <!-- </div> -->
+      </div>
+    </footer>
+
+    <dialog class="modal" id="projectModal" aria-label="Project details">
+      <div class="modalInner">
+        <button class="iconBtn modalClose" type="button" data-close-modal aria-label="Close">
+          <span class="iconBtnDot" aria-hidden="true"></span>
+        </button>
+        <div class="modalBody" id="modalBody"></div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

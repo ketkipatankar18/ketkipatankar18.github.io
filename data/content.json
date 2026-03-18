@@ -1,0 +1,450 @@
+{
+  "site": {
+    "name": "Ketki Patankar",
+    "roleHeadline": "Machine Learning • Computer Vision • Data & Cloud",
+    "location": "",
+    "contact": {
+      "phone": "+1 (858) 214-4148",
+      "emails": {
+        "personal": "ketkipatankar18@gmail.com",
+        "ucsd": "kpatankar@ucsd.edu"
+      },
+      "linkedinUrl": "https://www.linkedin.com/in/ketki-patankar/",
+      "githubUrl": "https://github.com/ketkipatankar18",
+      "resumePdfUrl": "assets/resume.pdf"
+    },
+    "headshot": {
+      "src": "assets/headshot.jpg",
+      "alt": "Professional headshot"
+    }
+  },
+  "professionalSummary": [
+    "I am a graduate student at UC San Diego and a former Software Engineer at Oracle with a strong interest in building practical AI systems.",
+    "My work focuses on multimodal machine learning, computer vision, and large language model systems, with an emphasis on building end-to-end ML pipelines, from data processing and model development to evaluation and deployment. I enjoy working at the intersection of deep learning, statistical modeling, scalable software systems, and strong engineering practices translating ideas into reliable, real-world AI solutions."
+  ],
+  "aboutMe": [],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": ["Python", "C++", "MATLAB", "C", "Java", "Groovy"]
+    },
+    {
+      "group": "Databases",
+      "items": ["SQL", "PL/SQL", "MySQL", "Oracle DB", "DynamoDB", "Pinecone"]
+    },
+    {
+      "group": "Libraries",
+      "items": ["OpenCV", "NumPy", "PyTorch", "TensorFlow", "Scikit-learn", "Matplotlib", "Pandas", "Hugging Face", "Keras", "FAISS"]
+    },
+    {
+      "group": "Machine Learning & AI",
+      "items": [
+      "Deep Learning",
+      "Computer Vision",
+      "Generative AI",
+      "Diffusion Models",
+      "GANs",
+      "Object Detection",
+      "Dimensionality Reduction (UMAP)",
+      "Model Evaluation"
+      ]
+      },
+      {
+        "group": "LLM & RAG Systems",
+        "items": [
+        "Large Language Models (LLMs)",
+        "Retrieval-Augmented Generation (RAG)",
+        "Prompt Engineering",
+        "Semantic Search",
+        "Vector Databases (ChromaDB)",
+        "Embeddings",
+        "LangChain"
+        ]
+      },
+      {
+        "group": "Cloud & Distributed Systems",
+        "items": [
+        "AWS",
+        "AWS Lambda",
+        "Amazon S3",
+        "DynamoDB",
+        "CloudFront",
+        "Serverless Architecture",
+        "DevOps"
+        ]
+      },
+      {
+        "group": "Tools & Technologies",
+        "items": [
+        "Docker",
+        "Git",
+        "Linux",
+        "Jupyter",
+        "Jenkins",
+        "JIRA",
+        "Confluence",
+        "CI/CD",
+        "APIs",
+        "JSON",
+        "ETL",
+        "ODI (Oracle Data Integrator)",
+        "Autosys",
+        "Maven",
+        "Gradle",
+        "ServiceNow",
+        "Bitbucket"
+        ]
+        },
+        {
+        "group": "Miscellaneous",
+        "items": [
+        "Data Structures and Algorithms",
+        "Agile Methodologies",
+        "Cross-functional Collaboration"
+        ]
+        }
+  ],
+  "certifications": [
+    {
+      "name": "SQL",
+      "issuer": "—",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=2B6E73ECF375276E3FE85B67C75210B5C6DD577C814D5A1479F97A8886ADBE9A"
+    },
+    {
+      "name": "Machine Learning",
+      "issuer": "—",
+      "url": "https://www.coursera.org/account/accomplishments/verify/E8GVEURWP59L?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+    },
+    {
+      "name": "Deep Learning",
+      "issuer": "—",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/483EMLC8Y8UZ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=s12n"
+    },
+    {
+      "name": "ODI (Oracle Data Integrator)",
+      "issuer": "Oracle",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=5C2FFAAB764B458627F62728018415A528392910294A7780A8A4FD1DDA881B8B"
+    }
+  ],
+  "education": [
+    {
+      "school": "University of California San Diego (UCSD)",
+      "degree": "Master of Science in Electrical and Computer Engineering",
+      "dates": "Sep 2024 – Jun 2026",
+      "location": "San Diego, California",
+      "notes": "GPA: 3.74/4.0",
+      "courses": "Statistical Learning, Linear Algebra, Deep Generative Models, Machine Learning, Recommender Systems and Web Mining",
+      "logo": "assets/logos/ucsd.png"
+    },
+    {
+      "school": "Pune Institute of Computer Technology",
+      "degree": "Bachelor of Engineering in Electronics and Telecommunication",
+      "dates": "Jul 2018 – Jun 2022",
+      "location": "Pune, Maharashtra, India",
+      "notes": "GPA: 4.0/4.0",
+      "courses": "Digital Image & Video Processing, Deep Learning, Data Structures and Algorithms, Artificial Intelligence",
+      "logo": "assets/logos/pict.webp"
+    }
+  ],
+  "experienceGroups": [
+    {
+      "organization": "Lo Labs (UC San Diego)",
+      "location": "San Diego, California",
+      "dates": "Mar 2025 – Present",
+      "logo": "assets/logos/ucsd.png",
+      "items": [
+        {
+          "title": "Graduate Researcher",
+          "subtitle": null,
+          "projects": [
+            {
+              "name": "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging",
+              "summary": "Automated faint test-line detection from LFA strip images to replace manual interpretation.",
+              "highlights": [
+                "Built the foundational signal processing pipeline for Lateral Flow Assay (LFA) strip analysis to automate line detection from images and replace manual interpretation.",
+                "Implemented denoising, adaptive region-of-interest selection, and cross-correlation to reliably locate faint test-line signals in noisy, low-concentration samples."
+              ]
+            },
+            {
+              "name": "Project: Biological Image Analysis with AI",
+              "summary": "Applied ML to analyze large-scale biological cell images for hierarchical classification.",
+              "highlights": [
+                "Analyzed large-scale biological cell images using supervised and unsupervised ML models for hierarchical cell classification.",
+                "Applied UMAP for dimensionality reduction to surface patterns and structure in high-dimensional imaging data."
+              ]
+            }
+          ],
+          "tags": ["Signal Processing", "Computer Vision", "Machine Learning", "UMAP"]
+        },
+        {
+          "title": "Summer Research Intern",
+          "projects": [
+            {
+              "name": "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging",
+              "summary": "Built the cloud-backed automation pipeline for photo upload, detection, OCR, and diagnostic result generation.",
+              "highlights": [
+                "Architected the AWS cloud backend (Lambda, S3, DynamoDB, CloudFront) that became the foundation for a full-stack multi-user platform for automated image upload, execution, and storage at scale.",
+                "Trained a YOLOv11-OBB object detection model on a self-labeled dataset of 200+ LFA strip images to detect and crop the test region from raw photos, eliminating manual alignment.",
+                "Integrated the YOLO model into the live web application to make the pipeline end-to-end automated: photo in → diagnostic result out.",
+                "Integrated OCR to detect C/T labels and dynamically compute test-line position per image, replacing hardcoded assumptions."
+              ]
+            }
+          ],
+          "subtitle": null,
+          "tags": ["AWS", "YOLO", "OCR", "Web App", "Object Detection", "Optical Character Recognition", "AWS Lambda", "S3 Bucket", "DynamoDB", "CloudFront"]
+        },
+        {
+          "title": "Research Assistant",
+          "projects": [
+            {
+              "name": "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging",
+              "summary": "Improved robust test-line detection for extremely diluted and visually faint LFA samples.",
+              "highlights": [
+                "Redesigned the cross-correlation pipeline, achieving 100% test-line detection on samples diluted to 1/250th concentration and 85% detection on low-concentration samples where signal is invisible to the naked eye.",
+                "Currently extended the diagnostic image classification system to incorporate generative models (GANs) for synthesizing more data for deeper analysis and robust classification."
+              ]
+            }
+          ],
+          "subtitle": null,
+          "tags": ["Signal Processing", "Computer Vision", "Generative AI", "Image Classification", "GANs"]
+        }
+      ]
+    },
+    {
+      "organization": "Oracle Corporation",
+      "logo": "assets/logos/oracle.png",
+      "location": "Bangalore, Karnataka, India",
+      "dates": "Jul 2022 – Apr 2024",
+      "items": [
+        {
+          "title": "Project 1: Data Migration Accelerator",
+          "subtitle": "ODI + Groovy accelerator for automated ETL migration from non-Oracle to Oracle Database on OCI and Changed Data Capture",
+          "highlights": [
+            "Designed and implemented an automated data migration accelerator using Oracle Data Integrator and Groovy scripting to migrate data from non-Oracle systems to Oracle databases on OCI, reducing manual effort and improving reliability of ETL workflows.",
+            "Reduced manual migration effort by ~70% by automatically generating ODI mappings, scenarios, packages, and CDC configurations from structured input specifications.",
+            "Implemented incremental data synchronization using Change Data Capture (CDC) with timestamp-based and trigger-based strategies to avoid full data reloads.",
+            "Developed Groovy automation scripts that programmatically created ODI projects, mappings, variables, and scenarios, eliminating repetitive configuration tasks.",
+            "Built a SQL-based reconciliation framework using record counts, aggregates, and set comparisons to validate migration accuracy across source and target systems.",
+            "Created loop-driven CDC packages capable of executing incremental loads dynamically across multiple tables and environments.",
+            "Owned the project end-to-end and presented the proof-of-concept to senior leadership including the VP."
+          ],
+          "tags": ["ODI", "Groovy", "ETL", "CDC", "OCI", "Automation", "Data Migration", "Databases", "SQL"]
+        },
+        {
+          "title": "Project 2: Splunk Monitoring & Test Automation",
+          "subtitle": "Splunk dashboards and test automation to reduce manual effort and speed up monitoring for testers.",
+          "highlights": [
+            "Helped testers save time and reduce manual work by centralizing monitoring and automating test log ingestion and job execution across environments.",
+            "Automated end-to-end testing workflows across DEV, UAT, and PROD by creating Autosys box jobs that ran dependent jobs sequentially, eliminating manual execution.",
+            "Built centralized Splunk dashboards to monitor microservice health, UI test results, and Autosys job statuses across DEV, UAT, and PROD environments.",
+            "Reduced testing and monitoring time from ~1 day to under 4 hours by replacing manual log inspection with automated dashboards and summarized log insights.",
+            "Wrote SQL/PLSQL queries with regex-based log parsing to extract structured metrics such as job status, execution time, and last run timestamps from application logs.",
+            "Developed a Java TestNG listener to automatically ingest UI test results into Splunk for real-time visibility.",
+            "Automated test workflows by creating Autosys job containers (box jobs) that executed dependent jobs sequentially instead of manual triggering.",
+            "Mentored teammates on Splunk dashboards and log analytics; later offered a Team Lead role before leaving for graduate studies."
+          ],
+          "tags": ["Splunk", "Java", "Autosys", "SQL", "PLSQL", "DevOps", "Microservices", "TestNG", "Dashboard", "Automation"]
+        }
+      ]
+    },
+    {
+      "organization": "Cardiac Design Labs",
+      "logo": "assets/logos/cdl.png",
+      "location": "Bangalore, Karnataka, India",
+      "dates": "Aug 2021 – Jun 2022",
+      "items": [
+        {
+          "title": "Applied Researcher",
+          "subtitle": "ML pipeline for non-invasive hemoglobin estimation from PPG signals and physiological biomarkers",
+          "highlights": [
+            "Built an end-to-end ML pipeline to predict hemoglobin levels non-invasively from PPG, achieving 87.27% accuracy with Support Vector Regression and 83.52% with Decision Trees across 50 patients.",
+            "Processed raw PPG waveforms in Python using Butterworth digital filters and derivative calculations to extract 30 physiological biomarkers (e.g., systolic/diastolic peaks, augmentation index).",
+            "Collected ground-truth data from 50 patients by coordinating with clinics and pathology labs during COVID-era restrictions, pairing sensor recordings with lab-verified measurements and demographics.",
+            "Cut model input complexity by 40% without sacrificing accuracy by using Correlation, XGBoost Gain, and F1 Score feature selection to identify 18 most predictive features out of 30.",
+            "Led a 3-person research team for 10 months at a Google Launchpad Grand Jury Prize–winning healthtech startup, driving the project from literature review through data collection, model training, and final results."
+          ],
+          "tags": ["Python", "Machine Learning", "Signal Processing", "Photoplethysmography", "Feature Extraction", "Biomedical Signals", "Healthcare AI", "SVR", "Decision Tree"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "snapchef",
+      "title": "SnapChef: RAG-based Recipe Recommendation System",
+      "gif": "assets/gifs/snapchef.gif",
+      "oneLiner": " ",
+      "stack": ["Python", "RAG", "LLMs", "Chroma DB", "Sentence Transformers", "Flask", "Streamlit", "LangChain", "Docker", "Azure", "OAuth", "Vector DB", "Semantic Search", "Open AI", "Prompt Engineering"],
+      "highlights": [
+        "Designed and built a Retrieval-Augmented Generation (RAG) system that recommends personalized recipes based on user ingredients, dietary preferences, and cooking time using GPT-4o and a vector database.",
+        "Indexed and processed 500K+ recipes by generating semantic embeddings using Sentence Transformers (all-MiniLM-L6-v2) and storing them in ChromaDB for efficient similarity search.",
+        "Developed a retrieval pipeline that converts user queries into contextual prompts, retrieves top-K relevant recipes, and provides grounded inputs to GPT-4o for customized suggestions.",
+        "Implemented a Flask backend API for scalable communication between the frontend interface and the vector database.",
+        "Built an interactive Streamlit frontend for dynamic recipe generation based on ingredients, time, and preferences.",
+        "Integrated LangChain conversational memory to support multi-turn follow-ups (substitutions, portion adjustments).",
+        "Containerized with Docker and deployed on Azure for reproducible environments and scalable access.",
+        "Implemented Google OAuth authentication for secure multi-user access."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/SnapChef"
+      }
+    },
+    {
+      "id": "guidedface",
+      "title": "GuidedFace: Generating Face Images Guided by Input Facial Landmarks and Prompts",
+      "gif": "assets/gifs/controlnet.gif",
+      "oneLiner": " ",
+      "stack": ["Python", "Computer Vision", "Generative AI", "ControlNet", "Fine Tuning", "Diffusion Models", "Image Generation", "Evaluation", "Feature Extraction"],
+      "highlights": [
+        "Built a controlled face generation pipeline using ControlNet and Stable Diffusion, enabling generation of realistic faces conditioned on both facial landmarks and text prompts.",
+        "Created a custom triplet dataset from the CelebA dataset consisting of (conditioning image, text prompt, target image) pairs for conditional image generation.",
+        "Implemented a facial landmark extraction pipeline using Dlib, generating structural conditioning maps for each face image.",
+        "Designed attribute-based prompts describing facial characteristics (expression, appearance, gender) to guide semantic features in the generated outputs.",
+        "Integrated ControlNet with Stable Diffusion to inject structural conditioning signals while preserving prompt-based semantic control.",
+        "Developed a GPU-based inference pipeline using DDIM sampling to generate high-resolution face images from conditioning inputs.",
+        "Implemented a batch generation workflow producing 2000+ images, enabling large-scale qualitative and quantitative evaluation.",
+        "Prepared aligned generated and real image datasets for evaluation using metrics such as Fréchet Inception Distance (FID)."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/GuidedFace"
+      }
+    },
+    {
+      "id": "motion",
+      "title": "Interaction-Aware Motion Prediction for Autonomous Driving",
+      "gifs": [
+        "assets/gifs/motionpred_merging.gif",
+        "assets/gifs/motionpred_overtaking.gif",
+        "assets/gifs/motionpred_unsignalized_intersection.gif"
+      ],
+      "oneLiner": " ",
+      "stack": ["Python", "PyTorch", "LSTM", "GRU", "Transformer", "Autonomous Driving", "Trajectory Prediction", "Sequence Modeling"],
+      "highlights": [
+        "Implemented and extended an interaction-aware motion prediction framework from research literature to forecast neighboring vehicle trajectories conditioned on the ego vehicle’s planned actions.",
+        "Added support for LSTM, GRU, and Transformer sequence modeling architectures for flexible experimentation.",
+        "Designed modular decoder implementations in PyTorch (LSTMCell, GRUCell, TransformerEncoder) with hidden size 384, enabling interchangeable predictors within the same pipeline.",
+        "Integrated the enhanced predictor into an autonomous driving planning pipeline, allowing a sampling-based planner to evaluate candidate ego trajectories based on predicted agent behavior.",
+        "Ensured compatibility across training and testing pipelines for seamless switching between decoder architectures.",
+        "Evaluated across multiple scenarios (merging, overtaking, unsignalized intersections) using ADE/FDE metrics.",
+        "Conducted comparative analysis of sequence models for accuracy, training speed, and long-range dependency modeling."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/Interaction-Aware-Motion-Prediction"
+      }
+    },
+    {
+      "id": "readmission",
+      "title": "Multi-Stage LLM Hospital Readmission Predictor",
+      "gif": "assets/gifs/hospital.gif",
+      "oneLiner": " ",
+      "stack": ["Python", "LLMs", "Clinical NLP", "MIMIC-III", "AWS Bedrock", "Claude", "Prompt Engineering", "Evaluation", "Healthcare AI", "JSON", "LLM-as-judge", "Time-series", "Feature Extraction"],
+      "highlights": [
+        "Built an end-to-end clinical data pipeline from MIMIC-III to construct a balanced cohort of 30 patient cases (15 readmitted / 15 non-readmitted), filtering records and validating readmission linkage.",
+        "Engineered a time-series vital sign feature pipeline selecting 68 clinically relevant parameters and aggregating into 4-hour temporal bins to capture deterioration patterns.",
+        "Designed structured prompts and reasoning constraints to ground predictions only in discharge-time information and prevent data leakage.",
+        "Developed a two-stage LLM reasoning architecture: Stage-1 analyzes physiologic patterns; Stage-2 integrates findings with discharge summaries to estimate 10-day readmission risk with interpretable explanations.",
+        "Deployed using AWS Bedrock with Claude 3.5 Haiku and enforced JSON-structured outputs for reliability and traceability.",
+        "Developed a multi-model LLM-as-judge evaluation framework where multiple LLMs independently scored reasoning quality across clinical accuracy, evidence grounding, logical coherence, and completeness.",
+        "Built an evaluation framework for prediction accuracy and reasoning quality; achieved 93.8% recall on readmitted patients and an 18.8/20 reasoning score using LLM-as-judge assessment."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/LLM_Hospital_Readmission_Prediction/"
+      }
+    },
+    {
+      "id": "segmentation",
+      "title": "Image Segmentation using DCT Features and Self-Adaptive Bayesian Classification",
+      "gif": "assets/gifs/segmentation.gif",
+      "oneLiner": " ",
+      "stack": ["Python", "MATLAB", "Statistical Learning", "Computer Vision", "Pattern Recognition", "Bayesian Classification", "Discrete Cosine Transform", "Feature Extraction"],
+      "highlights": [
+        "Built on an academic MATLAB implementation: initially developed the image segmentation approach using DCT features and Bayesian classification in MATLAB as part of coursework, establishing a strong foundation in classical computer vision techniques before extending and re-engineering the pipeline in Python.",
+        "Developed an image segmentation system using DCT-based frequency features and Bayesian classification to separate foreground pets from background regions.",
+        "Implemented 8×8 block-based DCT feature extraction with zigzag coefficient ordering, producing 64-dimensional feature vectors for texture analysis.",
+        "Designed a self-adaptive generative model by estimating foreground and background Gaussian distributions directly from each image.",
+        "Applied morphological erosion and dilation to generate reliable training regions and reduce boundary noise.",
+        "Built a pixel-wise Bayesian classifier comparing foreground vs background likelihoods for segmentation.",
+        "Evaluated performance across 100+ images using Probability of Error metrics, validating frequency-based statistical segmentation."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/Segmentation"
+      }
+    },
+    {
+      "id": "lowlight",
+      "title": "Low-light Image Enhancement with Halo Detection and Removal",
+      "gif": "assets/gifs/halo.gif",
+      "oneLiner": " ",
+      "stack": ["Python", "Deep Learning", "Computer Vision", "Denoising", "Image Enhancement", "Artifact Removal"],
+      "highlights": [
+        "Developed a low-light image enhancement system using a transformer-based RetinexFormer model to improve image brightness, reduce noise, and correct color distortions.",
+        "Conducted halo artifact analysis in enhanced images, identifying unwanted bright edges around sharp boundaries.",
+        "Implemented neighborhood-based filtering to automatically detect halo regions, improving post-processing reliability.",
+        "Combined neighborhood filtering with anisotropic diffusion to remove halos while preserving image sharpness and natural appearance."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/Retinexformer-master"
+      }
+    },
+    {
+      "id": "arkvl",
+      "title": "Arkvl – Book Recommendation System",
+      "gif": "assets/gifs/recommender.gif",
+      "oneLiner": " ",
+      "stack": ["Python", "Flask", "React", "PostgreSQL", "SQLAlchemy", "Recommender Systems"],
+      "highlights": [
+        "Built a dataset of 10,000+ books by developing web scraping pipelines and storing structured metadata in a PostgreSQL database using SQLAlchemy ORM.",
+        "Implemented an item-to-item collaborative filtering engine in Python to compute similarity across thousands of books and generate Top-N personalized recommendations.",
+        "Developed a full-stack web application using Flask (backend) and React (frontend) enabling users to browse books and receive real-time recommendations.",
+        "Designed RESTful APIs in Flask to connect the recommendation engine with the frontend, supporting efficient retrieval and recommendation generation from large book datasets."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/arkvl"
+      }
+    },
+    {
+      "id": "wavplayer",
+      "title": "Wav Music Player",
+      "gif": "assets/gifs/wavplayer.gif",
+      "oneLiner": " ",
+      "stack": ["Java", "Swing", "JavaSoundAPI", "MySQL", "JDBC", "GUI"],
+      "highlights": [
+        "Built a desktop WAV music player in Java using Swing, designing an interactive GUI with playlist browsing, playback controls, and real-time audio feedback.",
+        "Implemented audio playback using the Java Sound API (Clip, AudioInputStream), supporting play, pause, and resume by tracking the clip's frame position.",
+        "Integrated a MySQL database using JDBC to dynamically fetch song lists and metadata (genre, singer, year, language) for display in the UI.",
+        "Developed interactive audio controls, including real-time volume adjustment using FloatControl and a progress bar to track playback status.",
+        "Designed a modular playlist management system with features for song selection, file organization, and metadata viewing."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/WAV-Music-Player",
+        "video": "assets/music_player.mp4"
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "quote": "I had the pleasure of working closely with Ketki and was deeply impressed by her dedication and expertise. She demonstrated a profound understanding of DevOps tools and methodologies, which significantly contributed to timely deliverables and high work efficiency. Her meticulous attention to detail and proactive approach were invaluable assets to our team. Moreover, Ketki’s exceptional communication skills and collaborative nature facilitated seamless coordination with external teams. I wholeheartedly recommend Ketki to any organization seeking a skilled and reliable engineer.",
+      "name": "Vinutha GR",
+      "title": "Consulting Practice Director, Oracle Financial Services Software Ltd",
+      "linkedinUrl": "https://www.linkedin.com/in/vinutha-gr-b445101a/"
+    },
+    {
+      "quote": "Very organized, committed to results and a great team player who can motivate others. The detailed documentations on your assignments helped the team to easily pick up and continue the work after you move out. I am sure you will be a great asset to any team you join and a role model to others to follow.",
+      "name": "Sreejesh Rajan",
+      "title": "Senior Principal Consultant , Oracle",
+      "linkedinUrl": "https://www.linkedin.com/in/sreejesh-rajan-880284a6/"
+    },
+    {
+      "quote": "It has been a pleasure to work with Ketki. Her unwavering dedication and outstanding performance have made a significant impact on our team. Ketki's exceptional sincerity and commitment to every task are truly commendable. Ketki has excelled in solving complex problems, particularly within Splunk and the Test NG framework. Her ability to resolve intricate performance issues in Splunk queries is remarkable and showcases her deep understanding and technical prowess. Moreover, Ketki's quick learning capabilities enable her to swiftly adapt and master new concepts, consistently delivering high-quality results under tight deadlines. Ketki's professionalism, collaborative spirit, and supportive nature make her a role model within our team. Her peers look up to her, and her positive attitude and proactive approach have greatly contributed to our success. I have no doubt that Ketki will continue to excel in any future endeavors and bring immense value. Her contributions have been invaluable, and I wholeheartedly recommend her for any future opportunities. P.S. Ketki has a remarkable ability to turn every challenge she tackles into a success; truly, everything she touches becomes gold; and hence she has a nickname which resonates within our team **HERO**...",
+      "name": "Aadesh Dubey",
+      "title": "Principal Consultant, Oracle Financial Services Software Ltd",
+      "linkedinUrl": "https://www.linkedin.com/in/aadeshdubey/"
+    },
+    {
+      "quote": "Ketki is an extremely dedicated and capable technical developer. She is able to perform deep analysis and solutioning and create excellent development plans. Ketki has in depth knowledge of Jenkins and DevOps tools, Java development, Angular development, Jenkins CI/CD, Kubernetes Openshift cluster ,Automation of release process management lifecycle, Groovy and Shell scripting ,Using Service now to deploy applications, GitHub source management, and many other areas. Ketki is able to learn new technologies and apply them to technical solutions. Beyond all of that, she is a great team mate and a great person.",
+      "name": "Sreekanth Vempuluru",
+      "title": "Senior Software Developer, AANVI Cloud Technologies",
+      "linkedinUrl": "https://www.linkedin.com/in/sreekanth-vempuluru/"
+    }
+  ]
+}

@@ -556,6 +556,10 @@ function renderExperience(content) {
     return String(group?.organization || "").toLowerCase().includes("lo labs");
   }
 
+  function isOracleGroup(group) {
+    return String(group?.organization || "").toLowerCase().includes("oracle");
+  }
+
   // function getLoLabsProjectBlocks(item) {
   //   const sharedProjectName = "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging";
   //   const roleTitle = String(item?.title || "").toLowerCase();
@@ -597,9 +601,39 @@ function renderExperience(content) {
   //   return null;
   // }
 
-  function getLoLabsProjectBlocks(item) {
+  // function getLoLabsProjectBlocks(item) {
+  //   const sharedProjectName = "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging";
+  //   const roleTitle = String(item?.title || "").toLowerCase();
+  
+  //   if (Array.isArray(item.projects) && item.projects.length) {
+  //     return item.projects.map((proj) => ({
+  //       ...proj,
+  //       name: String(proj.name || "")
+  //         .replace(/^Project:\s*/i, "")
+  //         .trim() || sharedProjectName
+  //     }));
+  //   }
+  
+  //   if (roleTitle.includes("summer research intern") || roleTitle.includes("research assistant")) {
+  //     return [{
+  //       name: sharedProjectName,
+  //       summary: item.subtitle || null,
+  //       highlights: Array.isArray(item.highlights) ? item.highlights : []
+  //     }];
+  //   }
+
+  function getProjectSubBlocks(group, item) {
     const sharedProjectName = "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging";
     const roleTitle = String(item?.title || "").toLowerCase();
+  
+    if (isOracleGroup(group) && Array.isArray(item.projects) && item.projects.length) {
+      return item.projects.map((proj) => ({
+        ...proj,
+        name: String(proj.name || "")
+          .replace(/^Project\s*\d+\s*:\s*/i, "")
+          .trim() || "Project"
+      }));
+    }
   
     if (Array.isArray(item.projects) && item.projects.length) {
       return item.projects.map((proj) => ({
@@ -620,12 +654,19 @@ function renderExperience(content) {
   
     return null;
   }
+  
+  //   return null;
+  // }
+
+  // function shouldShowProjectTitleInSummary(group, item) {
+  //   const org = String(group?.organization || "").toLowerCase();
+
+  //   if (org.includes("oracle")) return true;
+
+  //   return false;
+  // }
 
   function shouldShowProjectTitleInSummary(group, item) {
-    const org = String(group?.organization || "").toLowerCase();
-
-    if (org.includes("oracle")) return true;
-
     return false;
   }
 
@@ -734,9 +775,13 @@ function renderExperience(content) {
       // const shouldUseProjectSubBlocks = false;
       // const shouldRenderLoLabsProjectsInline = Array.isArray(loLabsProjects) && loLabsProjects.length > 0;
 
-      const loLabsProjects = isLoLabsGroup(g) ? getLoLabsProjectBlocks(item) : null;
-const shouldUseProjectSubBlocks = Array.isArray(loLabsProjects) && loLabsProjects.length > 0;
-const shouldRenderLoLabsProjectsInline = false;
+      // const loLabsProjects = isLoLabsGroup(g) ? getLoLabsProjectBlocks(item) : null;
+      // const shouldUseProjectSubBlocks = Array.isArray(loLabsProjects) && loLabsProjects.length > 0;
+      // const shouldRenderLoLabsProjectsInline = false;
+
+      const projectSubBlocks = (isLoLabsGroup(g) || isOracleGroup(g)) ? getProjectSubBlocks(g, item) : null;
+      const shouldUseProjectSubBlocks = Array.isArray(projectSubBlocks) && projectSubBlocks.length > 0;
+      const shouldRenderLoLabsProjectsInline = false;
 
       const showProjectTitleInSummary = shouldShowProjectTitleInSummary(g, item);
       if (showProjectTitleInSummary && Array.isArray(item.projects) && item.projects.length) {
@@ -849,8 +894,10 @@ const shouldRenderLoLabsProjectsInline = false;
 
       const body = el("div", { class: "expItemBody" });
 
-      if (shouldUseProjectSubBlocks) {
-        for (const proj of loLabsProjects) {
+      // if (shouldUseProjectSubBlocks) {
+      //   for (const proj of loLabsProjects) {
+        if (shouldUseProjectSubBlocks) {
+          for (const proj of projectSubBlocks) {
           const projectTitle = el("div", { class: "expProjectTitleRow" }, [
             el("div", {
               class: "projectLabel expProjectLabel",

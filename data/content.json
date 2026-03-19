@@ -217,33 +217,56 @@
       "dates": "Jul 2022 – Apr 2024",
       "items": [
         {
-          "title": "Project 1: Data Migration Accelerator",
-          "subtitle": "ODI + Groovy accelerator for automated ETL migration from non-Oracle to Oracle Database on OCI and Changed Data Capture",
-          "highlights": [
-            "Designed and implemented an automated data migration accelerator using Oracle Data Integrator and Groovy scripting to migrate data from non-Oracle systems to Oracle databases on OCI, reducing manual effort and improving reliability of ETL workflows.",
-            "Reduced manual migration effort by ~70% by automatically generating ODI mappings, scenarios, packages, and CDC configurations from structured input specifications.",
-            "Implemented incremental data synchronization using Change Data Capture (CDC) with timestamp-based and trigger-based strategies to avoid full data reloads.",
-            "Developed Groovy automation scripts that programmatically created ODI projects, mappings, variables, and scenarios, eliminating repetitive configuration tasks.",
-            "Built a SQL-based reconciliation framework using record counts, aggregates, and set comparisons to validate migration accuracy across source and target systems.",
-            "Created loop-driven CDC packages capable of executing incremental loads dynamically across multiple tables and environments.",
-            "Owned the project end-to-end and presented the proof-of-concept to senior leadership including the VP."
+          "title": "Software Development Engineer",
+          "subtitle": null,
+          "projects": [
+            {
+              "name": "Project 1: Data Migration Accelerator",
+              "summary": "ODI + Groovy accelerator for automated ETL migration from non-Oracle to Oracle Database on OCI and Changed Data Capture",
+              "highlights": [
+                "Designed and implemented an automated data migration accelerator using Oracle Data Integrator and Groovy scripting to migrate data from non-Oracle systems to Oracle databases on OCI, reducing manual effort and improving reliability of ETL workflows.",
+                "Reduced manual migration effort by ~70% by automatically generating ODI mappings, scenarios, packages, and CDC configurations from structured input specifications.",
+                "Implemented incremental data synchronization using Change Data Capture (CDC) with timestamp-based and trigger-based strategies to avoid full data reloads.",
+                "Developed Groovy automation scripts that programmatically created ODI projects, mappings, variables, and scenarios, eliminating repetitive configuration tasks.",
+                "Built a SQL-based reconciliation framework using record counts, aggregates, and set comparisons to validate migration accuracy across source and target systems.",
+                "Created loop-driven CDC packages capable of executing incremental loads dynamically across multiple tables and environments.",
+                "Owned the project end-to-end and presented the proof-of-concept to senior leadership including the VP."
+              ]
+            },
+            {
+              "name": "Project 2: Splunk Monitoring & Test Automation",
+              "summary": "Splunk dashboards and test automation to reduce manual effort and speed up monitoring for testers.",
+              "highlights": [
+                "Helped testers save time and reduce manual work by centralizing monitoring and automating test log ingestion and job execution across environments.",
+                "Automated end-to-end testing workflows across DEV, UAT, and PROD by creating Autosys box jobs that ran dependent jobs sequentially, eliminating manual execution.",
+                "Built centralized Splunk dashboards to monitor microservice health, UI test results, and Autosys job statuses across DEV, UAT, and PROD environments.",
+                "Reduced testing and monitoring time from ~1 day to under 4 hours by replacing manual log inspection with automated dashboards and summarized log insights.",
+                "Wrote SQL/PLSQL queries with regex-based log parsing to extract structured metrics such as job status, execution time, and last run timestamps from application logs.",
+                "Developed a Java TestNG listener to automatically ingest UI test results into Splunk for real-time visibility.",
+                "Automated test workflows by creating Autosys job containers (box jobs) that executed dependent jobs sequentially instead of manual triggering.",
+                "Mentored teammates on Splunk dashboards and log analytics; later offered a Team Lead role before leaving for graduate studies."
+              ]
+            }
           ],
-          "tags": ["ODI", "Groovy", "ETL", "CDC", "OCI", "Automation", "Data Migration", "Databases", "SQL"]
-        },
-        {
-          "title": "Project 2: Splunk Monitoring & Test Automation",
-          "subtitle": "Splunk dashboards and test automation to reduce manual effort and speed up monitoring for testers.",
-          "highlights": [
-            "Helped testers save time and reduce manual work by centralizing monitoring and automating test log ingestion and job execution across environments.",
-            "Automated end-to-end testing workflows across DEV, UAT, and PROD by creating Autosys box jobs that ran dependent jobs sequentially, eliminating manual execution.",
-            "Built centralized Splunk dashboards to monitor microservice health, UI test results, and Autosys job statuses across DEV, UAT, and PROD environments.",
-            "Reduced testing and monitoring time from ~1 day to under 4 hours by replacing manual log inspection with automated dashboards and summarized log insights.",
-            "Wrote SQL/PLSQL queries with regex-based log parsing to extract structured metrics such as job status, execution time, and last run timestamps from application logs.",
-            "Developed a Java TestNG listener to automatically ingest UI test results into Splunk for real-time visibility.",
-            "Automated test workflows by creating Autosys job containers (box jobs) that executed dependent jobs sequentially instead of manual triggering.",
-            "Mentored teammates on Splunk dashboards and log analytics; later offered a Team Lead role before leaving for graduate studies."
-          ],
-          "tags": ["Splunk", "Java", "Autosys", "SQL", "PLSQL", "DevOps", "Microservices", "TestNG", "Dashboard", "Automation"]
+          "tags": [
+            "ODI",
+            "Groovy",
+            "ETL",
+            "CDC",
+            "OCI",
+            "Automation",
+            "Data Migration",
+            "Databases",
+            "SQL",
+            "Splunk",
+            "Java",
+            "Autosys",
+            "PLSQL",
+            "DevOps",
+            "Microservices",
+            "TestNG",
+            "Dashboard"
+          ]
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Ketki Patankar",
-    "roleHeadline": "Machine Learning • Computer Vision • Data & Cloud",
+    "roleHeadline": "AI/ML • LLM Systems • Data Engineering • Cloud Backend",
     "location": "",
     "contact": {
       "phone": "+1 (858) 214-4148",
@@ -19,26 +19,135 @@
     }
   },
   "professionalSummary": [
-    "I am a graduate student at UC San Diego and a former Software Engineer at Oracle with a strong interest in building practical AI systems.",
-    "My work focuses on multimodal machine learning, computer vision, and large language model systems, with an emphasis on building end-to-end ML pipelines, from data processing and model development to evaluation and deployment. I enjoy working at the intersection of deep learning, statistical modeling, scalable software systems, and strong engineering practices translating ideas into reliable, real-world AI solutions."
+    "Most AI projects never make it to production. Mine do.",
+    "I am a Master's graduate in Signal and Image Processing from UC San Diego and a former Software Engineer at Oracle Corporation. My background sits at an unusual intersection: two years building production data infrastructure and observability systems at enterprise scale, combined with graduate research in computer vision, generative AI, and large language models. That combination means I think about AI systems the way a software engineer would, through reliability, evaluation, monitoring, and what happens when things go wrong in production.",
+    "Before graduate school, I spent two years at Oracle Corporation building ETL automation platforms, distributed data pipelines, and observability infrastructure for enterprise financial systems, the kind of work that taught me what production engineering actually means at scale. At UC San Diego, I pivoted into AI research, building computer vision systems for medical diagnostics, LLM evaluation pipelines, and generative AI models while bringing the same engineering discipline from Oracle into every system I built. The result is a genuinely rare profile: someone who has shipped real software at enterprise scale and built real AI systems for production use.",
+    "The problems I find most interesting are the ones that require both sides of that skill set. How do you know whether an LLM is actually reasoning correctly, rather than merely sounding confident? How do you build a computer vision pipeline that holds up on real-world samples with noise, variation, and edge cases, not just clean benchmark data? How do you design cloud infrastructure that makes AI inference fast, observable, and reliable enough for real users to depend on? Those are the questions I keep coming back to."
   ],
   "aboutMe": [],
   "skills": [
-    {
-      "group": "Languages",
-      "items": ["Python", "C++", "MATLAB", "C", "Java", "Groovy"]
-    },
-    {
-      "group": "Databases",
-      "items": ["SQL", "PL/SQL", "MySQL", "Oracle DB", "DynamoDB", "Pinecone"]
-    },
-    {
-      "group": "Libraries",
-      "items": ["OpenCV", "NumPy", "PyTorch", "TensorFlow", "Scikit-learn", "Matplotlib", "Pandas", "Hugging Face", "Keras", "FAISS"]
-    },
-    {
-      "group": "Machine Learning & AI",
-      "items": [
+  {
+    "group": "Languages",
+    "items": [
+      "Python",
+      "Java",
+      "C++",
+      "C",
+      "SQL",
+      "PL/SQL",
+      "MATLAB",
+      "Groovy"
+    ]
+  },
+  {
+    "group": "Databases",
+    "items": [
+      "Oracle DB",
+      "PostgreSQL",
+      "MySQL",
+      "Microsoft SQL Server",
+      "DynamoDB",
+      "ChromaDB",
+      "Pinecone",
+      "Vector Databases"
+    ]
+  },
+  {
+    "group": "Data Engineering",
+    "items": [
+      "Oracle Data Integrator (ODI)",
+      "ETL/ELT Pipelines",
+      "Change Data Capture (CDC)",
+      "Data Modeling",
+      "Data Validation",
+      "SQL Reconciliation",
+      "Incremental Loading",
+      "Splunk",
+      "Autosys"
+    ]
+  },
+  {
+    "group": "Backend & APIs",
+    "items": [
+      "FastAPI",
+      "Flask",
+      "Spring Boot",
+      "Spring MVC",
+      "REST APIs",
+      "Microservices",
+      "React",
+      "TypeScript",
+      "Pydantic"
+    ]
+  },
+  {
+    "group": "Cloud & DevOps",
+    "items": [
+      "AWS Lambda",
+      "Amazon S3",
+      "DynamoDB",
+      "CloudFront",
+      "CloudWatch",
+      "Amazon SES",
+      "AWS CDK",
+      "Azure",
+      "Azure Container Apps",
+      "Azure Log Analytics",
+      "Docker",
+      "Terraform",
+      "Jenkins",
+      "Git",
+      "Bitbucket",
+      "Maven",
+      "Gradle",
+      "Linux",
+      "CI/CD",
+      "Infrastructure as Code",
+      "Serverless Architecture",
+      "Confluence",
+      "Postman",
+      "Selenium"
+    ]
+  },
+  {
+    "group": "AI/ML & Libraries",
+    "items": [
+      "PyTorch",
+      "TensorFlow",
+      "Scikit-learn",
+      "XGBoost",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "OpenCV",
+      "ONNX Runtime",
+      "Hugging Face",
+      "LangChain",
+      "Keras",
+      "FAISS"
+    ]
+  },
+  {
+    "group": "LLM & RAG Systems",
+    "items": [
+      "Large Language Models (LLMs)",
+      "Retrieval-Augmented Generation (RAG)",
+      "Prompt Engineering",
+      "Hybrid Search (BM25 + Dense)",
+      "Reciprocal Rank Fusion (RRF)",
+      "Cross-encoder Reranking",
+      "Semantic Search",
+      "Embeddings",
+      "LangChain",
+      "LLM-as-judge",
+      "RAGAS",
+      "LLM Evaluation",
+      "Guardrails"
+    ]
+  },
+  {
+    "group": "Machine Learning & AI",
+    "items": [
       "Deep Learning",
       "Computer Vision",
       "Generative AI",
@@ -47,63 +156,20 @@
       "Object Detection",
       "Dimensionality Reduction (UMAP)",
       "Model Evaluation"
-      ]
-      },
-      {
-        "group": "LLM & RAG Systems",
-        "items": [
-        "Large Language Models (LLMs)",
-        "Retrieval-Augmented Generation (RAG)",
-        "Prompt Engineering",
-        "Semantic Search",
-        "Vector Databases (ChromaDB)",
-        "Embeddings",
-        "LangChain"
-        ]
-      },
-      {
-        "group": "Cloud & Distributed Systems",
-        "items": [
-        "AWS",
-        "AWS Lambda",
-        "Amazon S3",
-        "DynamoDB",
-        "CloudFront",
-        "Serverless Architecture",
-        "DevOps"
-        ]
-      },
-      {
-        "group": "Tools & Technologies",
-        "items": [
-        "Docker",
-        "Git",
-        "Linux",
-        "Jupyter",
-        "Jenkins",
-        "JIRA",
-        "Confluence",
-        "CI/CD",
-        "APIs",
-        "JSON",
-        "ETL",
-        "ODI (Oracle Data Integrator)",
-        "Autosys",
-        "Maven",
-        "Gradle",
-        "ServiceNow",
-        "Bitbucket"
-        ]
-        },
-        {
-        "group": "Miscellaneous",
-        "items": [
-        "Data Structures and Algorithms",
-        "Agile Methodologies",
-        "Cross-functional Collaboration"
-        ]
-        }
-  ],
+    ]
+  },
+  {
+    "group": "Concepts",
+    "items": [
+      "System Design",
+      "Object-Oriented Design",
+      "Data Structures and Algorithms",
+      "Software Development Lifecycle (SDLC)",
+      "Agile Methodologies",
+      "Cross-functional Collaboration"
+    ]
+  }
+],
   "certifications": [
     {
       "name": "SQL",
@@ -158,11 +224,13 @@
           "subtitle": null,
           "projects": [
             {
-              "name": "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging",
-              "summary": "Automated faint test-line detection from LFA strip images to replace manual interpretation.",
+              "name": "Computer Vision–Based Signal Detection for Medical Diagnostics",
+              "summary": "Built the foundational signal processing pipeline for automated medical diagnostic test interpretation, working under the guidance of a professor to detect faint test-line signals that are often invisible to the human eye.",
               "highlights": [
-                "Built the foundational signal processing pipeline for Lateral Flow Assay (LFA) strip analysis to automate line detection from images and replace manual interpretation.",
-                "Implemented denoising, adaptive region-of-interest selection, and cross-correlation to reliably locate faint test-line signals in noisy, low-concentration samples."
+                "Lateral flow assays are one of the most widely used diagnostic tools in the world, but interpreting them manually is slow, subjective, and doesn't scale. The  first question was whether we could even reliably detect test lines from LFA strip images computationally.",
+                "Under the guidance of Professor Yuhwa Lo at UC San Diego, I built the foundational signal processing pipeline that everything else eventually built on top of. The core challenge was that test lines in low-concentration samples are extremely faint, often invisible to the human eye, so standard image processing approaches that work on clear signals weren't reliable enough.",
+                "I implemented adaptive denoising to clean up the raw images, followed by adaptive region-of-interest selection that dynamically identified the relevant zone of the strip rather than using fixed pixel coordinates that would break with any variation in image capture.",
+                "The detection itself used cross-correlation analysis, a signal processing technique that identifies where a known pattern most strongly matches the image, to locate faint test-line signals even in noisy, low-concentration samples where the signal was barely above the noise floor."
               ]
             },
             {
@@ -174,39 +242,87 @@
               ]
             }
           ],
-          "tags": ["Signal Processing", "Computer Vision", "Machine Learning", "UMAP"]
+          "tags": ["Signal Processing",
+                  "Computer Vision",
+                  "Machine Learning",
+                  "Cross-Correlation",
+                  "Adaptive Denoising",
+                  "Region of Interest",
+                  "UMAP",
+                  "Dimensionality Reduction",
+                  "Image Classification",
+                  "Python",
+                  "OpenCV",
+                  "Unsupervised Learning",
+                  "UMAP"]
         },
         {
           "title": "Summer Research Intern",
           "projects": [
             {
-              "name": "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging",
-              "summary": "Built the cloud-backed automation pipeline for photo upload, detection, OCR, and diagnostic result generation.",
+              "name": "Full-Stack AI Diagnostic Platform — Cloud Infrastructure & Computer Vision Pipeline",
+              "summary": "Built the full-stack cloud infrastructure and computer vision pipeline that turned the research prototype into a working product, from photo upload through automated diagnostic result delivery.",
               "highlights": [
-                "Architected the AWS cloud backend (Lambda, S3, DynamoDB, CloudFront) that became the foundation for a full-stack multi-user platform for automated image upload, execution, and storage at scale.",
-                "Trained a YOLOv11-OBB object detection model on a self-labeled dataset of 200+ LFA strip images to detect and crop the test region from raw photos, eliminating manual alignment.",
-                "Integrated the YOLO model into the live web application to make the pipeline end-to-end automated: photo in → diagnostic result out.",
-                "Integrated OCR to detect C/T labels and dynamically compute test-line position per image, replacing hardcoded assumptions."
+                "With the signal processing foundation in place, the next phase was building the infrastructure that would turn the research pipeline into something a real user could actually operate.",
+                "With the guidance of a mentor, I architected the AWS cloud backend, choosing a serverless approach using Lambda, API Gateway, S3, DynamoDB, and CloudFront. The design meant multiple researchers could run experiments simultaneously without any dedicated server infrastructure, and the whole thing could scale automatically with usage.",
+                "The computer vision side needed a smarter approach to locating the test region. Rather than relying on fixed crop coordinates, which broke whenever photos were taken at different angles or distances, I trained a YOLO OBB (Oriented Bounding Box) object detection model on a self-labeled dataset of 200+ LFA strip images. The OBB variant was important because strips are frequently photographed at an angle, and standard axis-aligned bounding boxes would crop the wrong region. The model learned to locate and crop the test region regardless of orientation.",
+                "I also integrated EasyOCR to dynamically detect the C and T control labels directly from the image. Previously the system used hardcoded pixel offsets to find these labels, which meant any variation in image framing broke the pipeline. OCR made label detection robust to real-world image variation.",
+                "With all the pieces working together, the pipeline became fully end-to-end automated: a researcher takes a photo, uploads it through the web app, the YOLO model locates the test region, OCR finds the control labels, the signal processing pipeline quantifies the test line, and a diagnostic result is returned automatically.",
+                "I built the React and TypeScript frontend that researchers actually use, designed around their real workflow, not a generic interface. The backend Lambda functions handled secure S3 uploads, asynchronous inference triggering, DynamoDB session management, and automated SES email delivery of results."
               ]
             }
           ],
           "subtitle": null,
-          "tags": ["AWS", "YOLO", "OCR", "Web App", "Object Detection", "Optical Character Recognition", "AWS Lambda", "S3 Bucket", "DynamoDB", "CloudFront"]
+          "tags": ["AWS Lambda",
+                    "Amazon S3",
+                    "DynamoDB",
+                    "CloudFront",
+                    "API Gateway",
+                    "YOLO OBB",
+                    "Object Detection",
+                    "EasyOCR",
+                    "OCR",
+                    "Computer Vision",
+                    "React",
+                    "TypeScript",
+                    "Python",
+                    "Serverless Architecture",
+                    "Full-Stack Development",
+                    "Web Application",
+                    "AWS CDK",
+                    "Docker"]
         },
         {
           "title": "Research Assistant",
           "projects": [
             {
-              "name": "Project: Computer Vision–Based Signal Detection for Lateral Flow Assay Imaging",
-              "summary": "Improved robust test-line detection for extremely diluted and visually faint LFA samples.",
+              "name": "Production Pipeline Hardening & Batch Processing Infrastructure",
+              "summary": "Pushed detection accuracy to the edge of what's physically possible, redesigning the pipeline to reliably detect test lines that no human can see, and building production-grade batch processing infrastructure for the lab.",
               "highlights": [
-                "Redesigned the cross-correlation pipeline, achieving 100% test-line detection on samples diluted to 1/250th concentration and 85% detection on low-concentration samples where signal is invisible to the naked eye.",
-                "Currently extended the diagnostic image classification system to incorporate generative models (GANs) for synthesizing more data for deeper analysis and robust classification."
+                "In this phase the focus shifted from building the pipeline to making it reliable enough to trust on the hardest samples — the ones where the signal is so faint it's completely invisible to the naked eye.",
+                "Built a fully automated preprocessing pipeline in Python that takes raw iPhone burst images as input and produces geometrically corrected crops ready for analysis — running a YOLO OBB model via ONNX Runtime to locate the test strip at any orientation, decoding the rotated bounding box with correct corner winding order, and applying a perspective transform to straighten the strip.",
+                "Implemented automatic orientation correction: after cropping all 99 burst frames, the pipeline computes a pixel-wise mean of the green channel, runs falling and rising edge detection on the column intensity profile to locate the control line, and checks which half of the image it falls in — if it's in the wrong half, all crops are rotated 180 degrees in-place and edge detection is re-run, ensuring correct orientation regardless of how the cassette was photographed.",
+                "Automated test-center detection using EasyOCR on the label region of the cropped reference frame — preprocessing with Otsu thresholding and its inverse at 3x upscale, running OCR on both and using the result with more detections. The detected control label position is used as a geometric anchor to correct for any physical offset between the printed label and the true control line edge, giving a corrected t_center without any manual measurement.",
+                "Built a batch processing script that auto-discovers all concentration folders and replicate samples, handles two different folder structures used by different experimenters, runs the full pipeline per sample, and writes results incrementally to a CSV after every sample — with a debug folder per sample containing YOLO detection overlays, Otsu label crop images, OCR detection overlays, and a mean image plot showing detected control line edges and t_center.",
+                "Redesigned the cross-correlation detection pipeline with improved adaptive algorithms — achieving 100% test-line detection accuracy on samples diluted to 1/250th concentration, and 85% detection on the lowest-concentration samples where no human could see a line at all."
               ]
             }
           ],
           "subtitle": null,
-          "tags": ["Signal Processing", "Computer Vision", "Generative AI", "Image Classification", "GANs"]
+          "tags": ["Signal Processing",
+                  "Cross-Correlation",
+                  "Computer Vision",
+                  "ONNX Runtime",
+                  "Inference Optimization",
+                  "AWS CDK",
+                  "Infrastructure as Code",
+                  "CloudWatch",
+                  "Amazon SES",
+                  "Observability",
+                  "Monitoring",
+                  "Python",
+                  "Docker",
+                  "Production AI Systems"]
         }
       ]
     },
@@ -221,51 +337,60 @@
           "subtitle": null,
           "projects": [
             {
-              "name": "Project 1: Data Migration Accelerator",
-              "summary": "ODI + Groovy accelerator for automated ETL migration from non-Oracle to Oracle Database on OCI and Changed Data Capture",
+              "name": "Project 1: Automated Cross-Database Migration Infrastructure",
+              "summary": "Built a metadata-driven ETL automation platform in Oracle Data Integrator (ODI) that eliminated manual database migration configuration, reducing manual effort by 70% across heterogeneous database systems on OCI Cloud.",
               "highlights": [
-                "Designed and implemented an automated data migration accelerator using Oracle Data Integrator and Groovy scripting to migrate data from non-Oracle systems to Oracle databases on OCI, reducing manual effort and improving reliability of ETL workflows.",
-                "Reduced manual migration effort by ~70% by automatically generating ODI mappings, scenarios, packages, and CDC configurations from structured input specifications.",
-                "Implemented incremental data synchronization using Change Data Capture (CDC) with timestamp-based and trigger-based strategies to avoid full data reloads.",
-                "Developed Groovy automation scripts that programmatically created ODI projects, mappings, variables, and scenarios, eliminating repetitive configuration tasks.",
-                "Built a SQL-based reconciliation framework using record counts, aggregates, and set comparisons to validate migration accuracy across source and target systems.",
-                "Created loop-driven CDC packages capable of executing incremental loads dynamically across multiple tables and environments.",
-                "Owned the project end-to-end and presented the proof-of-concept to senior leadership including the VP."
+                "The core problem I was solving was that migrating enterprise databases from non-Oracle systems to Oracle DB required engineers to manually create dozens of ETL mappings, scenarios, packages, and CDC configurations, one by one, for every single table. It was slow, repetitive, and didn't scale.",
+                "I designed and built a metadata-driven automation platform in Oracle Data Integrator (ODI) that completely eliminated that manual work. Instead of configuring each table by hand, engineers fill out a structured Excel specification and the platform auto-generates all the ODI artifacts, mappings, scenarios, variables, and datastore configurations, using a Groovy/SQL scripting framework I wrote from scratch.",
+                "The result was a 70% reduction in manual migration effort. What used to take days of repetitive configuration work could now be done in a fraction of the time, with fewer errors and a consistent output every time.",
+                "For the data synchronization side, I engineered both timestamp-based and trigger-based Change Data Capture (CDC) pipelines. These pipelines processed only changed records rather than reloading entire tables, which was critical for large production databases where full reloads would be prohibitively expensive and slow.",
+                "To make sure every migration was trustworthy, I built a SQL-based reconciliation framework that validated migration accuracy using three techniques after every run: record count comparisons, aggregate verification, and set-based MINUS operations. If anything didn't match, it was caught and flagged before anyone declared success.",
+                "The underlying data infrastructure was designed using a 3-layer ODI topology, Physical Data Servers, Logical Schema abstractions, and environment-specific Context mappings, which made the platform portable across different environments without reconfiguration.",
+                "I also built loop-driven CDC packages that could dynamically execute incremental loads across multiple tables and environments using variables and conditional execution, so the same package worked regardless of how many tables were in scope for a given migration run.",
+                "I owned this project completely, from the initial architecture through development, testing, and final proof-of-concept presentation to VP-level senior leadership. Presenting a system of this complexity to executive stakeholders and explaining both the technical approach and the business impact clearly was one of the more memorable parts of the experience."
+
               ]
             },
             {
-              "name": "Project 2: Splunk Monitoring & Test Automation",
-              "summary": "Splunk dashboards and test automation to reduce manual effort and speed up monitoring for testers.",
+              "name": "Observability and Workflow Automation Platform",
+              "summary": "Built a centralized observability and workflow automation platform that cut the daily testing and monitoring cycle from a full day to under 4 hours across DEV, UAT, and PROD.",
               "highlights": [
-                "Helped testers save time and reduce manual work by centralizing monitoring and automating test log ingestion and job execution across environments.",
-                "Automated end-to-end testing workflows across DEV, UAT, and PROD by creating Autosys box jobs that ran dependent jobs sequentially, eliminating manual execution.",
-                "Built centralized Splunk dashboards to monitor microservice health, UI test results, and Autosys job statuses across DEV, UAT, and PROD environments.",
-                "Reduced testing and monitoring time from ~1 day to under 4 hours by replacing manual log inspection with automated dashboards and summarized log insights.",
-                "Wrote SQL/PLSQL queries with regex-based log parsing to extract structured metrics such as job status, execution time, and last run timestamps from application logs.",
-                "Developed a Java TestNG listener to automatically ingest UI test results into Splunk for real-time visibility.",
-                "Automated test workflows by creating Autosys job containers (box jobs) that executed dependent jobs sequentially instead of manual triggering.",
-                "Mentored teammates on Splunk dashboards and log analytics; later offered a Team Lead role before leaving for graduate studies."
+                "Before this platform existed, testers across DEV, UAT, and PROD had to manually inspect logs, manually trigger jobs, and manually collect test results, every single day. It took about a day to get through the full testing cycle. My goal was to make that process essentially automatic.",
+                "I built a centralized log aggregation and observability platform on Splunk that pulled in logs from microservices, backend services, and UI test suites into a single place. Instead of engineers SSHing into servers and grepping through log files, everything was visible in one dashboard with real-time status across all environments.",
+                "To get structured, meaningful data into Splunk, I built reusable SQL/PLSQL log-processing pipelines with regex parsing that transformed raw, messy application logs into structured metrics, job status, execution time, last run timestamps, error rates, and more. These powered the production dashboards that teams used to monitor microservice health and backend service status.",
+                "For test automation, I built an event-driven Java TestNG listener that automatically streamed UI test execution results into Splunk in real time as they ran, 50+ test executions per day, eliminating the manual step of uploading log files after each run. This alone saved 1-2 engineering hours per day across the team.",
+                "For job orchestration, I designed Autosys Box Jobs with dependency graphs and parallel execution, so instead of manually triggering each job in sequence, a single command kicked off the entire testing pipeline with proper ordering, failure handling, and fault tolerance built in.",
+                "The end result was cutting the testing and monitoring cycle from roughly a full day down to under 4 hours,  across DEV, UAT, and PROD simultaneously.",
+                "I also mentored teammates on how to use Splunk for log analytics and dashboard building, and by the time I left for graduate school, I had been offered a Team Lead role, which I take as a signal that the work and the way I operated on the team made a real impression."
+
               ]
             }
           ],
           "tags": [
-            "ODI",
+            "Oracle Data Integrator (ODI)",
             "Groovy",
-            "ETL",
-            "CDC",
-            "OCI",
-            "Automation",
-            "Data Migration",
-            "Databases",
             "SQL",
+            "PL/SQL",
+            "Change Data Capture (CDC)",
+            "ETL Pipelines",
+            "Data Migration",
+            "Data Modeling",
+            "OCI Cloud",
+            "Database Automation",
+            "SQL Reconciliation",
+            "Incremental Loading",
             "Splunk",
             "Java",
-            "Autosys",
-            "PLSQL",
-            "DevOps",
-            "Microservices",
             "TestNG",
-            "Dashboard"
+            "Autosys",
+            "Log Aggregation",
+            "Observability",
+            "Structured Logging",
+            "Workflow Orchestration",
+            "Monitoring",
+            "Dashboards",
+            "DevOps",
+            "Microservices"
           ]
         }
       ]
@@ -278,15 +403,31 @@
       "items": [
         {
           "title": "Applied Researcher",
-          "subtitle": "ML pipeline for non-invasive hemoglobin estimation from PPG signals and physiological biomarkers",
+          "subtitle": "Predicting blood hemoglobin levels non-invasively from wrist sensor data — building an end-to-end ML pipeline at a Google Launchpad Grand Jury Prize–winning healthtech startup.",
           "highlights": [
-            "Built an end-to-end ML pipeline to predict hemoglobin levels non-invasively from PPG, achieving 87.27% accuracy with Support Vector Regression and 83.52% with Decision Trees across 50 patients.",
-            "Processed raw PPG waveforms in Python using Butterworth digital filters and derivative calculations to extract 30 physiological biomarkers (e.g., systolic/diastolic peaks, augmentation index).",
-            "Collected ground-truth data from 50 patients by coordinating with clinics and pathology labs during COVID-era restrictions, pairing sensor recordings with lab-verified measurements and demographics.",
-            "Cut model input complexity by 40% without sacrificing accuracy by using Correlation, XGBoost Gain, and F1 Score feature selection to identify 18 most predictive features out of 30.",
-            "Led a 3-person research team for 10 months at a Google Launchpad Grand Jury Prize–winning healthtech startup, driving the project from literature review through data collection, model training, and final results."
+            "This was my first experience leading a research project from scratch, and it was at a Google Launchpad Grand Jury Prize–winning healthtech startup, which set a high bar from the start.",
+            "The problem we were trying to solve was meaningful: blood hemoglobin levels are typically measured through invasive finger-prick or venous blood tests. We wanted to see if we could predict them accurately using only a PPG sensor, the same kind of optical sensor used in smartwatches, by analyzing the shape and characteristics of the pulse waveform.",
+            "The first challenge was data. We needed paired recordings: PPG sensor data and lab-verified hemoglobin measurements from the same patient at the same time. During COVID-era restrictions, coordinating data collection across clinics and pathology labs was genuinely difficult, but we collected complete, verified data from 50 patients, which gave us a solid foundation to work from.",
+            "Processing the raw PPG waveforms was the next challenge. These signals are noisy and require careful preprocessing to extract meaningful features. I applied Butterworth digital filters to remove noise, then used derivative calculations to identify key waveform landmarks, systolic peaks, diastolic peaks, augmentation index, and 27 other physiological biomarkers, extracting 30 features per patient in total.",
+            "Thirty features is a lot for a dataset of 50 patients, overfitting risk is real. I ran feature selection using three independent methods: XGBoost Gain, Pearson Correlation, and F1 Score ranking, and kept only the 18 features that consistently ranked as most predictive across all three methods. This cut model input complexity by 40% without sacrificing accuracy.",
+            "For modeling, I trained and compared Support Vector Regression and Decision Tree approaches. SVR achieved 87.3% accuracy and Decision Trees achieved 83.5% across the 50-patient dataset, both strong results given the non-invasive nature of the input signal.",
+            "I led a 3-person team through the entire 10-month project lifecycle, from literature review and sensor selection through data collection protocol design, signal processing pipeline development, model training, hyperparameter tuning, and final results writeup. It was the project that taught me how to own something from first principles to finished output."
           ],
-          "tags": ["Python", "Machine Learning", "Signal Processing", "Photoplethysmography", "Feature Extraction", "Biomedical Signals", "Healthcare AI", "SVR", "Decision Tree"]
+          "tags": ["Python",
+                    "Machine Learning",
+                    "Signal Processing",
+                    "PPG",
+                    "Butterworth Filter",
+                    "Feature Engineering",
+                    "XGBoost",
+                    "SVR",
+                    "Decision Trees",
+                    "Scikit-learn",
+                    "Healthcare AI",
+                    "Biomedical Signals",
+                    "Pandas",
+                    "NumPy",
+                    "Clinical Data"]
         }
       ]
     }
@@ -294,19 +435,37 @@
   "projects": [
     {
       "id": "snapchef",
-      "title": "SnapChef: RAG-based Recipe Recommendation System",
+      "title": "SnapChef: AI-Powered Recipe Recommendation System",
       "gif": "assets/gifs/snapchef.gif",
-      "oneLiner": " ",
-      "stack": ["Python", "RAG", "LLMs", "Chroma DB", "Sentence Transformers", "Flask", "Streamlit", "LangChain", "Docker", "Azure", "OAuth", "Vector DB", "Semantic Search", "Open AI", "Prompt Engineering"],
+      "oneLiner": "A production RAG system for personalized recipe recommendations with hybrid retrieval, conversational memory, and multi-layer evaluation.",
+      "stack": ["Python",
+    "FastAPI",
+    "Streamlit",
+    "Pinecone",
+    "LangChain",
+    "OpenAI GPT-4o",
+    "Anthropic Claude",
+    "RAG",
+    "BM25",
+    "Hybrid Search",
+    "Cross-encoder Reranking",
+    "Reciprocal Rank Fusion",
+    "RAGAS",
+    "LLM-as-judge",
+    "Docker",
+    "Azure Container Apps",
+    "Terraform",
+    "Google OAuth2",
+    "Azure Log Analytics"],
       "highlights": [
-        "Designed and built a Retrieval-Augmented Generation (RAG) system that recommends personalized recipes based on user ingredients, dietary preferences, and cooking time using GPT-4o and a vector database.",
-        "Indexed and processed 500K+ recipes by generating semantic embeddings using Sentence Transformers (all-MiniLM-L6-v2) and storing them in ChromaDB for efficient similarity search.",
-        "Developed a retrieval pipeline that converts user queries into contextual prompts, retrieves top-K relevant recipes, and provides grounded inputs to GPT-4o for customized suggestions.",
-        "Implemented a Flask backend API for scalable communication between the frontend interface and the vector database.",
-        "Built an interactive Streamlit frontend for dynamic recipe generation based on ingredients, time, and preferences.",
-        "Integrated LangChain conversational memory to support multi-turn follow-ups (substitutions, portion adjustments).",
-        "Containerized with Docker and deployed on Azure for reproducible environments and scalable access.",
-        "Implemented Google OAuth authentication for secure multi-user access."
+        "Built a personalized recipe recommendation system using Retrieval-Augmented Generation (RAG), indexing 500K+ recipes and combining Transformer-based Pinecone dense embedding search, BM25 keyword retrieval, and Reciprocal Rank Fusion (RRF) with cross-encoder reranking as a two-stage retrieval and ranking pipeline.",
+    "Migrated vector store from ChromaDB to Pinecone serverless (AWS us-east-1), reducing Docker image size from 4.87GB to 1.1GB and eliminating out-of-memory errors in cloud deployment.",
+    "Implemented multi-turn conversational follow-up via LangChain RunnableWithMessageHistory, enabling persistent recipe refinement across turns with full session memory.",
+    "Designed a multi-stage generation pipeline using GPT-4o with strict ingredient constraint enforcement, streaming output via Streamlit, and follow-up intent classification using GPT-4o-mini.",
+    "Implemented guardrails including an off-topic intent classifier, ingredient constraint enforcement, and missing ingredient gap detection before generation.",
+    "Containerized FastAPI backend with Pydantic response models using Docker multi-platform build (linux/amd64), deployed to Azure Container Apps with auto-scaling, Terraform IaC provisioning all Azure infrastructure, and Azure Log Analytics for centralized observability.",
+    "Built a multi-layer evaluation harness achieving RAGAS faithfulness 87.7% and answer relevancy 82.6% across 51 synthetic test cases generated with a custom persona-based TestsetGenerator.",
+    "Implemented LLM-as-judge scoring using GPT-4o-mini with cross-provider validation via Claude Haiku to eliminate self-evaluation bias, achieving 4.88/5 overall score."
       ],
       "links": {
         "repo": "https://github.com/ketkipatankar18/SnapChef"
@@ -317,16 +476,30 @@
       "title": "GuidedFace: Generating Face Images Guided by Input Facial Landmarks and Prompts",
       "gif": "assets/gifs/controlnet.gif",
       "oneLiner": " ",
-      "stack": ["Python", "Computer Vision", "Generative AI", "ControlNet", "Fine Tuning", "Diffusion Models", "Image Generation", "Evaluation", "Feature Extraction"],
+      "stack": ["Python",
+                "PyTorch",
+                "Stable Diffusion v1.5",
+                "ControlNet",
+                "Generative AI",
+                "Diffusion Models",
+                "Fine-tuning",
+                "Computer Vision",
+                "ONNX Runtime",
+                "A100 GPU",
+                "CelebA-HQ",
+                "Dlib",
+                "DDIM Sampling",
+                "Image Generation",
+                "FID Evaluation"],
       "highlights": [
         "Built a controlled face generation pipeline using ControlNet and Stable Diffusion, enabling generation of realistic faces conditioned on both facial landmarks and text prompts.",
         "Created a custom triplet dataset from the CelebA dataset consisting of (conditioning image, text prompt, target image) pairs for conditional image generation.",
         "Implemented a facial landmark extraction pipeline using Dlib, generating structural conditioning maps for each face image.",
         "Designed attribute-based prompts describing facial characteristics (expression, appearance, gender) to guide semantic features in the generated outputs.",
         "Integrated ControlNet with Stable Diffusion to inject structural conditioning signals while preserving prompt-based semantic control.",
-        "Developed a GPU-based inference pipeline using DDIM sampling to generate high-resolution face images from conditioning inputs.",
-        "Implemented a batch generation workflow producing 2000+ images, enabling large-scale qualitative and quantitative evaluation.",
-        "Prepared aligned generated and real image datasets for evaluation using metrics such as Fréchet Inception Distance (FID)."
+        "Froze base Stable Diffusion v1.5 weights and trained only the ControlNet encoder — managing the complete training lifecycle across 21,900 steps on an A100 GPU.",
+        "Optimized inference with ONNX Runtime export, achieving FID 31.036, Inception Score 3.671, and Procrustes Distance 0.966.",
+        "Implemented a batch generation workflow producing 2,000+ images for large-scale qualitative and quantitative evaluation."
       ],
       "links": {
         "repo": "https://github.com/ketkipatankar18/GuidedFace"
@@ -360,7 +533,21 @@
       "title": "Multi-Stage LLM Hospital Readmission Predictor",
       "gif": "assets/gifs/hospital.gif",
       "oneLiner": " ",
-      "stack": ["Python", "LLMs", "Clinical NLP", "MIMIC-III", "AWS Bedrock", "Claude", "Prompt Engineering", "Evaluation", "Healthcare AI", "JSON", "LLM-as-judge", "Time-series", "Feature Extraction"],
+      "stack": [
+  "Python",
+  "LLMs",
+  "Clinical NLP",
+  "MIMIC-III",
+  "AWS Bedrock",
+  "Claude 3.5",
+  "Prompt Engineering",
+  "LLM-as-judge",
+  "LLM Evaluation",
+  "Healthcare AI",
+  "Time-series",
+  "Feature Extraction",
+  "JSON Structured Outputs",
+  "Two-stage Reasoning"],
       "highlights": [
         "Built an end-to-end clinical data pipeline from MIMIC-III to construct a balanced cohort of 30 patient cases (15 readmitted / 15 non-readmitted), filtering records and validating readmission linkage.",
         "Engineered a time-series vital sign feature pipeline selecting 68 clinically relevant parameters and aggregating into 4-hour temporal bins to capture deterioration patterns.",

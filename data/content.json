@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Ketki Patankar",
-    "roleHeadline": "AI/ML • LLM Systems • Data Engineering • Cloud Backend",
+    "roleHeadline": "Software Engineering • System Design • Distributed Systems • Multi-Agent & LLM Systems",
     "location": "",
     "contact": {
       "phone": "+1 (858) 214-4148",
@@ -19,10 +19,10 @@
     }
   },
   "professionalSummary": [
-    "Most AI projects never make it to production. Mine do.",
-    "I am a Master's graduate in Signal and Image Processing from UC San Diego and a former Software Engineer at Oracle Corporation. My background sits at an unusual intersection: two years building production data infrastructure and observability systems at enterprise scale, combined with graduate research in computer vision, generative AI, and large language models. That combination means I think about AI systems the way a software engineer would, through reliability, evaluation, monitoring, and what happens when things go wrong in production.",
-    "Before graduate school, I spent two years at Oracle Corporation building ETL automation platforms, distributed data pipelines, and observability infrastructure for enterprise financial systems, the kind of work that taught me what production engineering actually means at scale. At UC San Diego, I pivoted into AI research, building computer vision systems for medical diagnostics, LLM evaluation pipelines, and generative AI models while bringing the same engineering discipline from Oracle into every system I built. The result is a genuinely rare profile: someone who has shipped real software at enterprise scale and built real AI systems for production use.",
-    "The problems I find most interesting are the ones that require both sides of that skill set. How do you know whether an LLM is actually reasoning correctly, rather than merely sounding confident? How do you build a computer vision pipeline that holds up on real-world samples with noise, variation, and edge cases, not just clean benchmark data? How do you design cloud infrastructure that makes AI inference fast, observable, and reliable enough for real users to depend on? Those are the questions I keep coming back to."
+    "I build software that ships, scales, and still works when you check it on a Monday morning.",
+    "I am a Software Engineer and recent M.S. graduate from UC San Diego and a former Software Development Engineer at Oracle. My background sits at an unusual intersection, two years building production backend systems, data pipelines, and observability infrastructure at enterprise scale, combined with graduate research in applied AI and distributed systems. That combination means I think about software and AI systems the way a backend engineer would, through reliability, fault tolerance, scalability, and what happens when things go wrong in production.",
+    "Before graduate school I spent two years at Oracle building ETL automation platforms, CDC pipelines, and centralized observability infrastructure for enterprise financial systems, the kind of work that taught me what production engineering actually means when systems cannot fail. At UC San Diego I brought that same discipline into AI, building multi-agent LLM systems, hybrid RAG pipelines with real evaluation frameworks and cloud infrastructure, while never losing sight of reliability, observability, and production readiness.",
+    "The problems I find most interesting sit at the intersection of both worlds. How do you design distributed systems that stay reliable when multiple dependencies fail simultaneously? How do you build AI infrastructure that is fast, observable, and production-ready rather than just impressive in a demo? How do you know whether your system is actually working correctly versus just appearing to work? Those are the questions I keep coming back to."
   ],
   "aboutMe": [],
   "skills": [
@@ -30,12 +30,10 @@
     "group": "Languages",
     "items": [
       "Python",
-      "Java",
       "C++",
-      "C",
+      "Java",
       "SQL",
       "PL/SQL",
-      "MATLAB",
       "Groovy"
     ]
   },
@@ -47,9 +45,12 @@
       "MySQL",
       "Microsoft SQL Server",
       "DynamoDB",
+      "Vector Databases",
       "ChromaDB",
       "Pinecone",
-      "Vector Databases"
+      "SQLite",    
+      "Redis",
+      "Weaviate"
     ]
   },
   {
@@ -60,8 +61,6 @@
       "Change Data Capture (CDC)",
       "Data Modeling",
       "Data Validation",
-      "SQL Reconciliation",
-      "Incremental Loading",
       "Splunk",
       "Autosys"
     ]
@@ -72,12 +71,14 @@
       "FastAPI",
       "Flask",
       "Spring Boot",
-      "Spring MVC",
       "REST APIs",
       "Microservices",
       "React",
       "TypeScript",
-      "Pydantic"
+      "Pydantic",
+      "Server-Sent Events (SSE)",
+      "gRPC",
+      "Next.js"
     ]
   },
   {
@@ -88,7 +89,6 @@
       "DynamoDB",
       "CloudFront",
       "CloudWatch",
-      "Amazon SES",
       "AWS CDK",
       "Azure",
       "Azure Container Apps",
@@ -106,67 +106,68 @@
       "Serverless Architecture",
       "Confluence",
       "Postman",
-      "Selenium"
+      "Selenium",
+      "AWS EC2",
+      "AWS API Gateway",
+      "AWS Bedrock"
     ]
   },
   {
-    "group": "AI/ML & Libraries",
+    "group": "AI & ML",
     "items": [
-      "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "XGBoost",
-      "NumPy",
-      "Pandas",
-      "Matplotlib",
-      "OpenCV",
-      "ONNX Runtime",
-      "Hugging Face",
       "LangChain",
-      "Keras",
-      "FAISS"
-    ]
-  },
-  {
-    "group": "LLM & RAG Systems",
-    "items": [
-      "Large Language Models (LLMs)",
-      "Retrieval-Augmented Generation (RAG)",
+      "LangGraph",
+      "MCP (Model Context Protocol)",
+      "RAG (Retrieval-Augmented Generation)",
+      "Agentic AI",
       "Prompt Engineering",
+      "RAGAS",
+      "LLM-as-judge",
+      "LLM Evaluation",
       "Hybrid Search (BM25 + Dense)",
       "Reciprocal Rank Fusion (RRF)",
       "Cross-encoder Reranking",
       "Semantic Search",
       "Embeddings",
-      "LangChain",
-      "LLM-as-judge",
-      "RAGAS",
-      "LLM Evaluation",
-      "Guardrails"
-    ]
-  },
-  {
-    "group": "Machine Learning & AI",
-    "items": [
-      "Deep Learning",
+      "Guardrails",
+      "OpenAI",
+      "Anthropic",
+      "Hugging Face",
+      "PyTorch",
+      "Scikit-learn",
+      "NumPy",
+      "Pandas",
+      "OpenCV",
+      "ONNX Runtime",
       "Computer Vision",
+      "Deep Learning",
       "Generative AI",
-      "Diffusion Models",
-      "GANs",
-      "Object Detection",
-      "Dimensionality Reduction (UMAP)",
-      "Model Evaluation"
+      "Object Detection"
     ]
   },
   {
     "group": "Concepts",
     "items": [
       "System Design",
+      "Distributed Systems",
+      "Scalability",
+      "Fault Tolerance",
+      "Graceful Degradation",
+      "Event-Driven Architecture",
+      "Observability",
+      "Caching",
+      "Rate Limiting",
+      "Load Balancing",
+      "Message Queues (SQS, Kafka)",
+      "Async Processing",
+      "Circuit Breaker",
+      "Exponential Backoff",
+      "CAP Theorem",
+      "Database Indexing",
       "Object-Oriented Design",
-      "Data Structures and Algorithms",
-      "Software Development Lifecycle (SDLC)",
-      "Agile Methodologies",
-      "Cross-functional Collaboration"
+      "Data Structures & Algorithms",
+      "SDLC",
+      "Agile Methodologies"
     ]
   }
 ],
@@ -199,7 +200,6 @@
       "dates": "Sep 2024 – Jun 2026",
       "location": "San Diego, California",
       "notes": "GPA: 3.74/4.0",
-      "courses": "Statistical Learning, Linear Algebra, Deep Generative Models, Machine Learning, Recommender Systems and Web Mining",
       "logo": "assets/logos/ucsd.png"
     },
     {
@@ -208,11 +208,56 @@
       "dates": "Jul 2018 – Jun 2022",
       "location": "Pune, Maharashtra, India",
       "notes": "GPA: 4.0/4.0",
-      "courses": "Digital Image & Video Processing, Deep Learning, Data Structures and Algorithms, Artificial Intelligence",
       "logo": "assets/logos/pict.webp"
     }
   ],
   "experienceGroups": [
+    {
+      "organization": "Lo Labs at UC San Diego",
+      "logo": "assets/logos/ucsd.png",
+      "location": "San Diego, California",
+      "dates": "March 2025 – Present",
+      "items": [
+        {
+          "title": "Summer Research Intern → Research Assistant",
+          "projects": [
+            {
+              "name": "Project: AI-Powered Diagnostic Analysis Platform",
+              "summary": "Built and deployed an end-to-end AI inference pipeline on AWS serverless infrastructure, reducing diagnostic processing to under 10 seconds.",
+              "highlights": [
+                "The project involved building an automated image analysis and diagnostic pipeline, a system where a single image input could produce a reliable diagnostic result in under 10 seconds, handling cases that are difficult or impossible to assess through manual visual inspection.",
+                "Integrated AWS serverless infrastructure from the ground up, Lambda for inference execution, API Gateway for request routing, S3 for image storage, DynamoDB for result persistence, and CloudFront for distribution, with all infrastructure provisioned and managed via Infrastructure-as-Code using AWS CDK.",
+                "Built automated image preprocessing and classification components integrating object detection and OCR-based label verification, handling inputs under varied real-world imaging conditions including different angles, lighting, and orientations.",
+                "Developed a full-stack multi-user web platform supporting automated image upload, backend algorithm execution, and scalable result visualization, enabling multiple users to submit and retrieve results concurrently.",
+                "Improved and extended REST APIs supporting multi-user access, backend processing pipelines, and result delivery across the platform.",
+                "Authored detailed technical documentation for the platform architecture, pipeline components, and API specifications.",
+                "Collaborated directly with the principal investigator, PhD researchers, and postdoctoral scientists throughout the project. Presented technical progress and findings at regular lab meetings.",
+                "Started as a Graduate Researcher in February 2025, transitioned to a full-time Summer Research Intern in August 2025, and was extended to a Research Assistant role based on contributions to the project."
+              ]
+            }
+          ],
+          "tags": [
+            "Python",
+            "AWS Lambda",
+            "Amazon S3",
+            "DynamoDB",
+            "CloudFront",
+            "AWS API Gateway",
+            "AWS CDK",
+            "Infrastructure as Code",
+            "Serverless Architecture",
+            "Computer Vision",
+            "Object Detection",
+            "OCR",
+            "REST APIs",
+            "Full-Stack Development",
+            "Signal Processing",
+            "Technical Documentation",
+            "Cross-functional Collaboration"
+          ]
+        }
+      ]
+    },
     {
       "organization": "Oracle Corporation",
       "logo": "assets/logos/oracle.png",
@@ -230,9 +275,10 @@
                 "The core problem I was solving was that migrating enterprise databases from non-Oracle systems to Oracle DB required engineers to manually create dozens of ETL mappings, scenarios, packages, and CDC configurations, one by one, for every single table. It was slow, repetitive, and didn't scale.",
                 "I designed and built a metadata-driven automation platform in Oracle Data Integrator (ODI) that completely eliminated that manual work. Instead of configuring each table by hand, engineers fill out a structured Excel specification and the platform auto-generates all the ODI artifacts, mappings, scenarios, variables, and datastore configurations, using a Groovy/SQL scripting framework I wrote from scratch.",
                 "The result was a 70% reduction in manual migration effort. What used to take days of repetitive configuration work could now be done in a fraction of the time, with fewer errors and a consistent output every time.",
-                "For the data synchronization side, I engineered both timestamp-based and trigger-based Change Data Capture (CDC) pipelines. These pipelines processed only changed records rather than reloading entire tables, which was critical for large production databases where full reloads would be prohibitively expensive and slow.",
+                "Implemented an incremental data sync pattern using CDC to process only changed records, avoiding expensive full table reloads on large production databases. This was a deliberate system design decision, minimizing load on source financial systems while guaranteeing consistency through timestamp-based and trigger-based capture strategies.",
                 "To make sure every migration was trustworthy, I built a SQL-based reconciliation framework that validated migration accuracy using three techniques after every run: record count comparisons, aggregate verification, and set-based MINUS operations. If anything didn't match, it was caught and flagged before anyone declared success.",
-                "The underlying data infrastructure was designed using a 3-layer ODI topology, Physical Data Servers, Logical Schema abstractions, and environment-specific Context mappings, which made the platform portable across different environments without reconfiguration.",
+                "Built the reconciliation framework as a post-migration validation layer, a deliberate separation of concerns between data movement and data verification, ensuring that the migration pipeline and its correctness checks could evolve independently.",
+                "Designed a layered architecture separating physical data sources from logical schema abstractions, making the platform portable across environments without reconfiguration.",
                 "I also built loop-driven CDC packages that could dynamically execute incremental loads across multiple tables and environments using variables and conditional execution, so the same package worked regardless of how many tables were in scope for a given migration run.",
                 "I owned this project completely, from the initial architecture through development, testing, and final proof-of-concept presentation to VP-level senior leadership. Presenting a system of this complexity to executive stakeholders and explaining both the technical approach and the business impact clearly was one of the more memorable parts of the experience."
 
@@ -244,12 +290,14 @@
               "highlights": [
                 "Before this platform existed, testers across DEV, UAT, and PROD had to manually inspect logs, manually trigger jobs, and manually collect test results, every single day. It took about a day to get through the full testing cycle. My goal was to make that process essentially automatic.",
                 "I built a centralized log aggregation and observability platform on Splunk that pulled in logs from microservices, backend services, and UI test suites into a single place. Instead of engineers SSHing into servers and grepping through log files, everything was visible in one dashboard with real-time status across all environments.",
+                "Designed the observability platform around a structured logging approach, raw application logs were transformed into structured metrics at ingestion time via SQL/PLSQL processing pipelines, making the data queryable and dashboard-ready rather than requiring manual log inspection for every incident.",
                 "To get structured, meaningful data into Splunk, I built reusable SQL/PLSQL log-processing pipelines with regex parsing that transformed raw, messy application logs into structured metrics, job status, execution time, last run timestamps, error rates, and more. These powered the production dashboards that teams used to monitor microservice health and backend service status.",
-                "For test automation, I built an event-driven Java TestNG listener that automatically streamed UI test execution results into Splunk in real time as they ran, 50+ test executions per day, eliminating the manual step of uploading log files after each run. This alone saved 1-2 engineering hours per day across the team.",
+                "Built an event-driven Java TestNG listener using the observer pattern, test execution events were automatically captured and streamed into Splunk in real time, decoupling test execution from result collection entirely. This eliminated manual log uploads for 50+ daily test executions, saving 1-2 engineering hours per day.",
                 "For job orchestration, I designed Autosys Box Jobs with dependency graphs and parallel execution, so instead of manually triggering each job in sequence, a single command kicked off the entire testing pipeline with proper ordering, failure handling, and fault tolerance built in.",
-                "The end result was cutting the testing and monitoring cycle from roughly a full day down to under 4 hours,  across DEV, UAT, and PROD simultaneously.",
+                "The Autosys workflow implemented a DAG-based orchestration pattern, each job declared its dependencies explicitly, enabling maximum parallel execution where jobs were independent and guaranteed sequential ordering where they were not. This reduced total pipeline execution time significantly compared to the previous sequential manual approach.",
+                "The end result was cutting the testing and monitoring cycle from roughly a full day down to under 4 hours, across DEV, UAT, and PROD simultaneously.",
+                "The platform was designed for multi-environment observability from the start, a single Splunk instance with environment-tagged events provided unified visibility across DEV, UAT, and PROD, making cross-environment comparison and debugging significantly faster than checking each environment separately.",
                 "I also mentored teammates on how to use Splunk for log analytics and dashboard building, and by the time I left for graduate school, I had been offered a Team Lead role, which I take as a signal that the work and the way I operated on the team made a real impression."
-
               ]
             }
           ],
@@ -262,10 +310,6 @@
             "ETL Pipelines",
             "Data Migration",
             "Data Modeling",
-            "OCI Cloud",
-            "Database Automation",
-            "SQL Reconciliation",
-            "Incremental Loading",
             "Splunk",
             "Java",
             "TestNG",
@@ -275,9 +319,17 @@
             "Structured Logging",
             "Workflow Orchestration",
             "Monitoring",
-            "Dashboards",
             "DevOps",
-            "Microservices"
+            "Microservices",
+            "Jenkins",
+            "CI/CD",
+            "Event-Driven Architecture",
+            "DAG Orchestration",
+            "Observer Pattern",
+            "Separation of Concerns",
+            "Layered Architecture",
+            "Fault Tolerance",
+            "Distributed Systems"
           ]
         }
       ]
@@ -290,36 +342,73 @@
       "items": [
         {
           "title": "Applied Researcher",
-          "subtitle": "Predicting blood hemoglobin levels non-invasively from wrist sensor data — building an end-to-end ML pipeline at a Google Launchpad Grand Jury Prize–winning healthtech startup.",
+          "subtitle": "Built an end-to-end supervised ML pipeline for non-invasive hemoglobin prediction at a Google Launchpad Grand Jury Prize–winning healthtech startup, achieving 87.3% accuracy with SVR across 50 patients.",
           "highlights": [
-            "This was my first experience leading a research project from scratch, and it was at a Google Launchpad Grand Jury Prize–winning healthtech startup, which set a high bar from the start.",
-            "The problem we were trying to solve was meaningful: blood hemoglobin levels are typically measured through invasive finger-prick or venous blood tests. We wanted to see if we could predict them accurately using only a PPG sensor, the same kind of optical sensor used in smartwatches, by analyzing the shape and characteristics of the pulse waveform.",
-            "The first challenge was data. We needed paired recordings: PPG sensor data and lab-verified hemoglobin measurements from the same patient at the same time. During COVID-era restrictions, coordinating data collection across clinics and pathology labs was genuinely difficult, but we collected complete, verified data from 50 patients, which gave us a solid foundation to work from.",
-            "Processing the raw PPG waveforms was the next challenge. These signals are noisy and require careful preprocessing to extract meaningful features. I applied Butterworth digital filters to remove noise, then used derivative calculations to identify key waveform landmarks, systolic peaks, diastolic peaks, augmentation index, and 27 other physiological biomarkers, extracting 30 features per patient in total.",
-            "Thirty features is a lot for a dataset of 50 patients, overfitting risk is real. I ran feature selection using three independent methods: XGBoost Gain, Pearson Correlation, and F1 Score ranking, and kept only the 18 features that consistently ranked as most predictive across all three methods. This cut model input complexity by 40% without sacrificing accuracy.",
-            "For modeling, I trained and compared Support Vector Regression and Decision Tree approaches. SVR achieved 87.3% accuracy and Decision Trees achieved 83.5% across the 50-patient dataset, both strong results given the non-invasive nature of the input signal.",
-            "I led a 3-person team through the entire 10-month project lifecycle, from literature review and sensor selection through data collection protocol design, signal processing pipeline development, model training, hyperparameter tuning, and final results writeup. It was the project that taught me how to own something from first principles to finished output."
-          ],
+            "Led a 3-person team building an end-to-end supervised ML pipeline for non-invasive hemoglobin prediction from PPG signals, owning the full lifecycle from data collection protocol design through signal processing pipeline development, model training, and results writeup.",
+            "Built a signal processing pipeline applying Butterworth digital filters and derivative-based landmark detection to extract 30 physiological features per patient from noisy raw waveform data.",
+            "Reduced feature space by 40% using ensemble feature selection across XGBoost Gain, Pearson Correlation, and F1 Score ranking, achieving 87.3% accuracy with SVR and 83.5% with Decision Trees across 50 patients."
+            ],
           "tags": ["Python",
                     "Machine Learning",
                     "Signal Processing",
-                    "PPG",
-                    "Butterworth Filter",
                     "Feature Engineering",
                     "XGBoost",
                     "SVR",
                     "Decision Trees",
                     "Scikit-learn",
                     "Healthcare AI",
-                    "Biomedical Signals",
                     "Pandas",
-                    "NumPy",
-                    "Clinical Data"]
+                    "NumPy"]
         }
       ]
     }
   ],
   "projects": [
+    {
+      "id": "buganalyzer",
+      "title": "BugAnalyzer: Multi-Agent System for Automated Bug Resolution",
+      "gif": "assets/gifs/bug_analyzer.gif",
+      "oneLiner": "A 5-agent LangGraph pipeline that triages software bugs against 100k+ resolved Apache JIRA tickets with async processing, circuit breakers, and human-in-the-loop escalation.",
+      "stack": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "Next.js",
+        "Weaviate",
+        "nomic-embed-text-v1.5",
+        "Cohere Rerank",
+        "Claude Sonnet",
+        "Gemini Flash",
+        "Groq Llama",
+        "MCP (Model Context Protocol)",
+        "Server-Sent Events (SSE)",
+        "SQLite",
+        "Slack API",
+        "Atlassian Jira API",
+        "AWS EC2",
+        "Vercel",
+        "Circuit Breaker",
+        "Exponential Backoff",
+        "Async Processing",
+        "RAG",
+        "Agentic AI"
+      ],
+      "highlights": [
+        "Architected a 5-agent LangGraph pipeline where each agent has a distinct responsibility and the most appropriate model for that responsibility — a deliberate separation of concerns that keeps each agent independently replaceable. Classifier and Severity agents run in parallel via ThreadPoolExecutor since they are independent computations reading the same input and writing to different state keys. Sequential execution would have added 3-5 seconds of unnecessary latency.",
+        "Designed a two-stage retrieval architecture to address the precision gap in pure vector search. Weaviate fetches 50 semantic candidates using nomic-embed-text-v1.5 embeddings. Cohere cross-encoder reranks to the top 15 by reading the query and each document together — scoring actual relevance rather than embedding distance. The two stages have different performance characteristics: the first stage optimizes for recall at speed, the second for precision at the cost of latency.",
+        "Made a data-driven embedding model selection decision. Token distribution analysis on 714k raw JIRA tickets showed 22% truncation at the 512-token limit — meaning 1 in 5 tickets was silently losing its resolution notes and comment threads at index time. Switching to nomic-embed-text-v1.5 with an 8192-token context window reduced truncation to zero. The architecture choice was driven by the data distribution, not documentation defaults.",
+        "Decoupled HTTP submission from LLM inference using an async job pattern. A POST to /analyze returns a job ID in under 200ms. The 5-agent pipeline runs as a background task. Agent completion events are streamed to the frontend via Server-Sent Events — each agent emits a real event when it actually completes, replacing fake JavaScript timers with actual backend state. This reduced user-perceived latency from 25 seconds of blocking HTTP to sub-200ms acknowledgment.",
+        "Implemented a multi-layer escalation system with explicit fault isolation between layers. Rule-based checks fire first with no LLM overhead — security keywords, sub-0.5 confidence, no retrieved issues, immediate severity flags. For borderline confidence between 0.5 and 0.65, Groq Llama performs a single-word urgency classification. This layered design means the common case (clear escalate or clear pass) costs zero LLM calls, and only ambiguous cases invoke the additional model.",
+        "Applied the circuit breaker pattern independently to each external dependency — Slack and Jira have separate breakers with a 3-failure threshold and 60-second recovery timeout. If Slack is unavailable, the Jira integration still executes. If both are unavailable, the analysis pipeline completes and the review queue persists the escalated bug for manual follow-up. A single external service outage cannot cascade into a system-wide failure.",
+        "Wrapped all LLM API calls with exponential backoff and random jitter using tenacity. The jitter was a deliberate design decision — without it, multiple concurrent users hitting the same rate limit would retry at identical intervals, creating synchronized retry spikes that re-trigger the rate limit. Random jitter staggers retries across the time window, absorbing burst load naturally.",
+        "Replaced in-memory Python lists for the review queue and feedback log with a 4-table SQLite schema — analyses, review_queue, feedback, jobs. In-memory storage loses all state on server restart, making the human-in-the-loop review queue unreliable in production. SQLite adds zero infrastructure overhead while providing persistence, queryability, and ACID guarantees for the review workflow.",
+        "Implemented structured audit logging as a cross-cutting concern separate from the pipeline logic. Every analysis appends one JSON record to append-only JSONL — confidence scores, similarity metrics, MCP tool calls, escalation decisions, Slack and Jira outcomes, and response times. Append-only JSONL is crash-safe, requires no schema migration, and feeds directly into downstream evaluation pipelines without transformation.",
+        "Exposed two MCP tools to Claude Sonnet during the Draft Response stage — get_ticket_details for fetching full discussion threads on specific tickets, and search_full_dataset for keyword-based fallback search when semantic retrieval is insufficient. This makes the agent genuinely agentic: Claude decides at inference time whether it needs additional context, rather than the pipeline always fetching a fixed input regardless of retrieval quality."
+      ],
+      "links": {
+        "repo": "https://github.com/ketkipatankar18/Multi-Agent-BugAnalyzer"
+      }
+    },
     {
       "id": "snapchef",
       "title": "SnapChef: AI-Powered Recipe Recommendation System",
@@ -359,63 +448,6 @@
       }
     },
     {
-      "id": "guidedface",
-      "title": "GuidedFace: Generating Face Images Guided by Input Facial Landmarks and Prompts",
-      "gif": "assets/gifs/controlnet.gif",
-      "oneLiner": " ",
-      "stack": ["Python",
-                "PyTorch",
-                "Stable Diffusion v1.5",
-                "ControlNet",
-                "Generative AI",
-                "Diffusion Models",
-                "Fine-tuning",
-                "Computer Vision",
-                "ONNX Runtime",
-                "A100 GPU",
-                "CelebA-HQ",
-                "Dlib",
-                "DDIM Sampling",
-                "Image Generation",
-                "FID Evaluation"],
-      "highlights": [
-        "Built a controlled face generation pipeline using ControlNet and Stable Diffusion, enabling generation of realistic faces conditioned on both facial landmarks and text prompts.",
-        "Created a custom triplet dataset from the CelebA dataset consisting of (conditioning image, text prompt, target image) pairs for conditional image generation.",
-        "Implemented a facial landmark extraction pipeline using Dlib, generating structural conditioning maps for each face image.",
-        "Designed attribute-based prompts describing facial characteristics (expression, appearance, gender) to guide semantic features in the generated outputs.",
-        "Integrated ControlNet with Stable Diffusion to inject structural conditioning signals while preserving prompt-based semantic control.",
-        "Froze base Stable Diffusion v1.5 weights and trained only the ControlNet encoder — managing the complete training lifecycle across 21,900 steps on an A100 GPU.",
-        "Optimized inference with ONNX Runtime export, achieving FID 31.036, Inception Score 3.671, and Procrustes Distance 0.966.",
-        "Implemented a batch generation workflow producing 2,000+ images for large-scale qualitative and quantitative evaluation."
-      ],
-      "links": {
-        "repo": "https://github.com/ketkipatankar18/GuidedFace"
-      }
-    },
-    {
-      "id": "motion",
-      "title": "Interaction-Aware Motion Prediction for Autonomous Driving",
-      "gifs": [
-        "assets/gifs/motionpred_merging.gif",
-        "assets/gifs/motionpred_overtaking.gif",
-        "assets/gifs/motionpred_unsignalized_intersection.gif"
-      ],
-      "oneLiner": " ",
-      "stack": ["Python", "PyTorch", "LSTM", "GRU", "Transformer", "Autonomous Driving", "Trajectory Prediction", "Sequence Modeling"],
-      "highlights": [
-        "Implemented and extended an interaction-aware motion prediction framework from research literature to forecast neighboring vehicle trajectories conditioned on the ego vehicle’s planned actions.",
-        "Added support for LSTM, GRU, and Transformer sequence modeling architectures for flexible experimentation.",
-        "Designed modular decoder implementations in PyTorch (LSTMCell, GRUCell, TransformerEncoder) with hidden size 384, enabling interchangeable predictors within the same pipeline.",
-        "Integrated the enhanced predictor into an autonomous driving planning pipeline, allowing a sampling-based planner to evaluate candidate ego trajectories based on predicted agent behavior.",
-        "Ensured compatibility across training and testing pipelines for seamless switching between decoder architectures.",
-        "Evaluated across multiple scenarios (merging, overtaking, unsignalized intersections) using ADE/FDE metrics.",
-        "Conducted comparative analysis of sequence models for accuracy, training speed, and long-range dependency modeling."
-      ],
-      "links": {
-        "repo": "https://github.com/ketkipatankar18/Interaction-Aware-Motion-Prediction"
-      }
-    },
-    {
       "id": "readmission",
       "title": "Multi-Stage LLM Hospital Readmission Predictor",
       "gif": "assets/gifs/hospital.gif",
@@ -424,9 +456,7 @@
   "Python",
   "LLMs",
   "Clinical NLP",
-  "MIMIC-III",
   "AWS Bedrock",
-  "Claude 3.5",
   "Prompt Engineering",
   "LLM-as-judge",
   "LLM Evaluation",
@@ -434,87 +464,31 @@
   "Time-series",
   "Feature Extraction",
   "JSON Structured Outputs",
-  "Two-stage Reasoning"],
+  "AWS Bedrock",
+  "Pipeline Architecture",
+  "LLM Evaluation"],
       "highlights": [
-        "Built an end-to-end clinical data pipeline from MIMIC-III to construct a balanced cohort of 30 patient cases (15 readmitted / 15 non-readmitted), filtering records and validating readmission linkage.",
-        "Engineered a time-series vital sign feature pipeline selecting 68 clinically relevant parameters and aggregating into 4-hour temporal bins to capture deterioration patterns.",
-        "Designed structured prompts and reasoning constraints to ground predictions only in discharge-time information and prevent data leakage.",
-        "Developed a two-stage LLM reasoning architecture: Stage-1 analyzes physiologic patterns; Stage-2 integrates findings with discharge summaries to estimate 10-day readmission risk with interpretable explanations.",
-        "Deployed using AWS Bedrock with Claude 3.5 Haiku and enforced JSON-structured outputs for reliability and traceability.",
-        "Developed a multi-model LLM-as-judge evaluation framework where multiple LLMs independently scored reasoning quality across clinical accuracy, evidence grounding, logical coherence, and completeness.",
-        "Built an evaluation framework for prediction accuracy and reasoning quality; achieved 93.8% recall on readmitted patients and an 18.8/20 reasoning score using LLM-as-judge assessment."
-      ],
+        "Designed a two-stage LLM inference pipeline on AWS Bedrock (Claude 3.5) enforcing JSON-structured outputs for reliability and downstream traceability, Stage 1 analyzes physiological patterns, Stage 2 integrates findings to generate risk assessments with interpretable explanations.",
+        "Built a multi-model LLM-as-judge evaluation framework using cross-provider validation across multiple LLMs to eliminate self-evaluation bias, achieving 93.8% recall and 18.8/20 reasoning score.",
+        "Engineered a clinical data preprocessing pipeline selecting 68 parameters and aggregating into temporal bins to capture time-series deterioration patterns across 38,600+ patient records.",
+        "Implemented prompt engineering and reasoning constraints to prevent data leakage and ground model predictions strictly in discharge-time information."],
       "links": {
         "repo": "https://github.com/ketkipatankar18/LLM_Hospital_Readmission_Prediction/"
-      }
-    },
-    {
-      "id": "segmentation",
-      "title": "Image Segmentation using DCT Features and Self-Adaptive Bayesian Classification",
-      "gif": "assets/gifs/segmentation.gif",
-      "oneLiner": " ",
-      "stack": ["Python", "MATLAB", "Statistical Learning", "Computer Vision", "Pattern Recognition", "Bayesian Classification", "Discrete Cosine Transform", "Feature Extraction"],
-      "highlights": [
-        "Built on an academic MATLAB implementation: initially developed the image segmentation approach using DCT features and Bayesian classification in MATLAB as part of coursework, establishing a strong foundation in classical computer vision techniques before extending and re-engineering the pipeline in Python.",
-        "Developed an image segmentation system using DCT-based frequency features and Bayesian classification to separate foreground pets from background regions.",
-        "Implemented 8×8 block-based DCT feature extraction with zigzag coefficient ordering, producing 64-dimensional feature vectors for texture analysis.",
-        "Designed a self-adaptive generative model by estimating foreground and background Gaussian distributions directly from each image.",
-        "Applied morphological erosion and dilation to generate reliable training regions and reduce boundary noise.",
-        "Built a pixel-wise Bayesian classifier comparing foreground vs background likelihoods for segmentation.",
-        "Evaluated performance across 100+ images using Probability of Error metrics, validating frequency-based statistical segmentation."
-      ],
-      "links": {
-        "repo": "https://github.com/ketkipatankar18/Segmentation"
-      }
-    },
-    {
-      "id": "lowlight",
-      "title": "Low-light Image Enhancement with Halo Detection and Removal",
-      "gif": "assets/gifs/halo.gif",
-      "oneLiner": " ",
-      "stack": ["Python", "Deep Learning", "Computer Vision", "Denoising", "Image Enhancement", "Artifact Removal"],
-      "highlights": [
-        "Developed a low-light image enhancement system using a transformer-based RetinexFormer model to improve image brightness, reduce noise, and correct color distortions.",
-        "Conducted halo artifact analysis in enhanced images, identifying unwanted bright edges around sharp boundaries.",
-        "Implemented neighborhood-based filtering to automatically detect halo regions, improving post-processing reliability.",
-        "Combined neighborhood filtering with anisotropic diffusion to remove halos while preserving image sharpness and natural appearance."
-      ],
-      "links": {
-        "repo": "https://github.com/ketkipatankar18/Retinexformer-master"
       }
     },
     {
       "id": "arkvl",
       "title": "Arkvl – Book Recommendation System",
       "gif": "assets/gifs/recommender.gif",
-      "oneLiner": " ",
-      "stack": ["Python", "Flask", "React", "PostgreSQL", "SQLAlchemy", "Recommender Systems"],
+      "oneLiner": "A full-stack book recommendation platform with a collaborative filtering engine, REST APIs, and PostgreSQL backend serving 10,000+ books.",
+      "stack": ["Python", "Flask", "React", "PostgreSQL", "SQLAlchemy", "Recommender Systems", "REST APIs", "Web Scraping", "Full-Stack", "Collaborative Filtering"],
       "highlights": [
-        "Built a dataset of 10,000+ books by developing web scraping pipelines and storing structured metadata in a PostgreSQL database using SQLAlchemy ORM.",
-        "Implemented an item-to-item collaborative filtering engine in Python to compute similarity across thousands of books and generate Top-N personalized recommendations.",
-        "Developed a full-stack web application using Flask (backend) and React (frontend) enabling users to browse books and receive real-time recommendations.",
-        "Designed RESTful APIs in Flask to connect the recommendation engine with the frontend, supporting efficient retrieval and recommendation generation from large book datasets."
-      ],
+        "Designed and implemented a RESTful API layer in Flask connecting a PostgreSQL database to a React frontend, supporting real-time recommendation retrieval across 10,000+ books.",
+        "Built automated web scraping pipelines to collect, clean, and persist structured book metadata into PostgreSQL using SQLAlchemy ORM with efficient indexing for fast query performance.",
+        "Implemented an item-to-item collaborative filtering engine computing similarity scores across the full book catalog and serving personalized Top-N recommendations via a RESTful endpoint.",
+        "Designed a modular full-stack architecture separating the recommendation engine, REST API layer, and React frontend, enabling each component to be developed and scaled independently."],
       "links": {
         "repo": "https://github.com/ketkipatankar18/arkvl"
-      }
-    },
-    {
-      "id": "wavplayer",
-      "title": "Wav Music Player",
-      "gif": "assets/gifs/wavplayer.gif",
-      "oneLiner": " ",
-      "stack": ["Java", "Swing", "JavaSoundAPI", "MySQL", "JDBC", "GUI"],
-      "highlights": [
-        "Built a desktop WAV music player in Java using Swing, designing an interactive GUI with playlist browsing, playback controls, and real-time audio feedback.",
-        "Implemented audio playback using the Java Sound API (Clip, AudioInputStream), supporting play, pause, and resume by tracking the clip's frame position.",
-        "Integrated a MySQL database using JDBC to dynamically fetch song lists and metadata (genre, singer, year, language) for display in the UI.",
-        "Developed interactive audio controls, including real-time volume adjustment using FloatControl and a progress bar to track playback status.",
-        "Designed a modular playlist management system with features for song selection, file organization, and metadata viewing."
-      ],
-      "links": {
-        "repo": "https://github.com/ketkipatankar18/WAV-Music-Player",
-        "video": "assets/music_player.mp4"
       }
     }
   ],
